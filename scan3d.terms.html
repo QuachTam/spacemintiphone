@@ -3,10 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terms of Service - Scan3d Suite</title>
+    <title>Terms of Service - Scan3d Room</title>
     <style>
         :root {
             --primary: #0A84FF;
+            --accent: #0A84FF;
             --bg-color: #0d1117;
             --surface: #161b22;
             --border: #30363d;
@@ -19,6 +20,7 @@
         @media (prefers-color-scheme: light) {
             :root {
                 --primary: #0066CC;
+                --accent: #0066CC;
                 --bg-color: #f6f8fa;
                 --surface: #ffffff;
                 --border: #d0d7de;
@@ -29,28 +31,23 @@
             }
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-color);
             color: var(--text-main);
             line-height: 1.65;
-            padding: 40px 20px;
+            padding: 36px 16px;
         }
 
         .container {
-            max-width: 820px;
+            max-width: 840px;
             margin: 0 auto;
             background: var(--surface);
             border: 1px solid var(--border);
             border-radius: 14px;
-            padding: 48px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            padding: 44px;
             position: relative;
         }
 
@@ -58,24 +55,27 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
             margin-bottom: 24px;
         }
 
         .badge {
             display: inline-block;
-            background: rgba(10, 132, 255, 0.15);
+            background: color-mix(in srgb, var(--primary) 16%, transparent);
             color: var(--primary);
             padding: 4px 12px;
             border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
+            font-size: 0.82rem;
+            font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
 
-        /* Language Switcher */
         .lang-switch {
             display: inline-flex;
+            flex-wrap: wrap;
+            gap: 2px;
             background: var(--btn-bg);
             border: 1px solid var(--border);
             border-radius: 20px;
@@ -86,9 +86,9 @@
             background: transparent;
             border: none;
             color: var(--text-muted);
-            padding: 4px 14px;
+            padding: 4px 11px;
             border-radius: 16px;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             font-weight: 600;
             cursor: pointer;
             transition: all 0.2s ease;
@@ -97,7 +97,6 @@
         .lang-btn.active {
             background: var(--primary);
             color: #ffffff;
-            box-shadow: 0 2px 6px rgba(10, 132, 255, 0.3);
         }
 
         .lang-btn:hover:not(.active) {
@@ -105,334 +104,302 @@
         }
 
         .header {
-            margin-bottom: 32px;
+            margin-bottom: 28px;
             border-bottom: 1px solid var(--border);
-            padding-bottom: 24px;
+            padding-bottom: 20px;
         }
 
         h1 {
-            font-size: 2.2rem;
+            font-size: 2.05rem;
             font-weight: 700;
             margin-bottom: 8px;
-            letter-spacing: -0.5px;
+            letter-spacing: -0.4px;
         }
 
         .subtitle {
             color: var(--text-muted);
-            font-size: 0.95rem;
+            font-size: 0.92rem;
         }
 
         h2 {
-            font-size: 1.35rem;
+            font-size: 1.28rem;
             font-weight: 600;
-            margin-top: 32px;
-            margin-bottom: 12px;
+            margin-top: 28px;
+            margin-bottom: 10px;
             color: var(--text-main);
             border-bottom: 1px solid var(--border);
             padding-bottom: 6px;
         }
 
-        p {
-            margin-bottom: 16px;
-            color: var(--text-main);
+        p { margin-bottom: 14px; color: var(--text-main); }
+        ul { margin: 10px 0 14px 22px; color: var(--text-main); }
+        li { margin-bottom: 7px; }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.88em;
+            padding: 1px 5px;
+            border-radius: 4px;
+            background: var(--btn-bg);
         }
 
-        ul {
-            margin: 12px 0 16px 24px;
-            color: var(--text-main);
+        .privacy-pillar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+            margin: 22px 0;
         }
 
-        li {
-            margin-bottom: 8px;
+        .pillar-card {
+            background: rgba(127, 127, 127, 0.06);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 18px;
+        }
+
+        .pillar-card h3 {
+            font-size: 1.0rem;
+            margin-bottom: 6px;
+            color: var(--primary);
+        }
+
+        .pillar-card p {
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin: 0;
         }
 
         .highlight-box {
-            background: rgba(10, 132, 255, 0.08);
+            background: color-mix(in srgb, var(--primary) 9%, transparent);
             border-left: 4px solid var(--primary);
-            padding: 16px 20px;
+            padding: 15px 18px;
             border-radius: 6px;
-            margin: 20px 0;
-            font-size: 0.95rem;
+            margin: 18px 0;
+            font-size: 0.94rem;
         }
 
         footer {
-            margin-top: 48px;
-            padding-top: 24px;
+            margin-top: 40px;
+            padding-top: 20px;
             border-top: 1px solid var(--border);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--text-muted);
             text-align: center;
         }
 
-        footer a {
-            color: var(--primary);
+        footer a, a.link {
+            color: var(--accent);
             text-decoration: none;
         }
 
-        footer a:hover {
-            text-decoration: underline;
-        }
+        footer a:hover, a.link:hover { text-decoration: underline; }
 
-        /* Language Content Visibility */
-        [lang="vi"] {
-            display: none;
+        @media (max-width: 600px) {
+            .container { padding: 24px 18px; }
+            h1 { font-size: 1.6rem; }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="top-bar">
-            <span class="badge" id="legal-badge">Legal Agreement</span>
+            <span class="badge" id="page-badge">Legal Agreement</span>
             <div class="lang-switch">
-                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">English</button>
-                <button class="lang-btn" id="btn-es" onclick="setLanguage('es')">Español</button>
-                <button class="lang-btn" id="btn-vi" onclick="setLanguage('vi')">Tiếng Việt</button>
+                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">EN</button>
+                <button class="lang-btn" id="btn-de" onclick="setLanguage('de')">DE</button>
+                <button class="lang-btn" id="btn-ja" onclick="setLanguage('ja')">日本語</button>
+                <button class="lang-btn" id="btn-fr" onclick="setLanguage('fr')">FR</button>
+                <button class="lang-btn" id="btn-es" onclick="setLanguage('es')">ES</button>
+                <button class="lang-btn" id="btn-vi" onclick="setLanguage('vi')">VI</button>
             </div>
         </div>
 
-        <!-- ENGLISH CONTENT -->
-        <div id="content-en" lang="en">
+        <!-- EN CONTENT -->
+        <div id="content-en" lang="en" style="display: block;">
             <header class="header">
-                <h1>Terms of Service</h1>
-                <p class="subtitle">Effective Date: November 28, 2026 &bull; Last updated: November 28, 2026</p>
+                <h1>Terms of Service — Scan3d Room</h1>
+                <p class="subtitle">Effective Date: December 3, 2026 &bull; Last updated: December 3, 2026</p>
             </header>
-
-            <section>
-                <p>Welcome to <strong>Scan3d Suite</strong> (including <em>Scan3d: LiDAR Room Plan & CAD</em>, <em>Scan3d - Body Measure & Sizing</em>, and associated companion tools), operated and provided by <strong>CraftApp</strong> ("we", "our", or "us").</p>
-                
-                <p>By downloading, installing, accessing, or using any Scan3d mobile or desktop application, you agree to be bound by these Terms of Service ("Terms") and Apple's Standard Licensed Application End User License Agreement (EULA). If you do not agree to these Terms, please do not use the application.</p>
-            </section>
-
+            <p>Welcome to <strong>Scan3d: LiDAR Floor Plan &amp; CAD</strong> (<em>Scan3d Room</em>), developed and operated by <strong>CraftApp</strong>. By downloading or using Scan3d Room on iPhone or iPad, you agree to these Terms of Service and Apple's Standard Licensed Application EULA.</p>
             <h2>1. Description of Service</h2>
-            <p>Scan3d provides augmented reality (AR), LiDAR scanning, CAD floor planning, cross-section body measurement, and 3D modeling tools for iOS, iPadOS, and macOS. These services include, but are not limited to:</p>
+            <p>Scan3d Room provides on-device LiDAR room scanning (RoomPlan), floor area mapping, 360° object capture, 3D laser tape measurement, modular Bill of Materials (BOM) quoting with labor attachment, branded A4 PDF export, and 2D/3D CAD export (<code>.SVG</code>, <code>.DXF</code>, <code>.USDZ</code>, <code>.OBJ</code>).</p>
+            <h2>2. Engineering &amp; Construction Disclaimer</h2>
+            <div class="highlight-box"><strong>Important Notice:</strong> Scan3d Room is designed for spatial estimation, interior planning, and preliminary material takeoffs. It does <strong>not</strong> replace licensed architectural stamps, structural engineering surveys, or legal land surveying. Contractors should verify critical jobsite tolerances before irreversible cuts or bulk material orders.</div>
+            <h2>3. Subscriptions &amp; In-App Purchases (Scan3d Pro)</h2>
             <ul>
-                <li><strong>Scan3d Room:</strong> LiDAR-assisted room scanning, millimeter estimation, floor plan generation, 3D laser measurement, and CAD vector exports (SVG, DXF, USDZ).</li>
-                <li><strong>Scan3d Tailor:</strong> Camera/LiDAR-assisted anthropometric 3D body estimation, cross-section slicing, fitting profile management, and bespoke specification export.</li>
+                <li><strong>Billing &amp; Free Trial:</strong> Payment is charged to your Apple ID account upon confirmation (or at the end of an eligible 3-day free trial on the Yearly plan unless cancelled at least 24 hours prior).</li>
+                <li><strong>Auto-Renewal:</strong> Subscriptions renew automatically unless auto-renew is turned off at least 24 hours before the end of the current period.</li>
+                <li><strong>Management &amp; Refunds:</strong> Manage or cancel anytime in <em>iOS Settings &gt; Apple Account &gt; Subscriptions</em>. Refunds are governed directly by Apple Inc.</li>
             </ul>
-
-            <h2>2. Medical & Engineering Disclaimer</h2>
-            <div class="highlight-box">
-                <strong>Notice:</strong> Scan3d is designed for general surveying, spatial estimation, interior planning, and bespoke tailoring sizing. While our software utilizes advanced sensors and algorithms:
-                <ul style="margin: 8px 0 0 20px;">
-                    <li>It is <strong>not</strong> certified as a medical device or diagnostic instrument.</li>
-                    <li>It does <strong>not</strong> replace licensed professional structural surveying, stamped architectural blueprints, or certified legal land measurement.</li>
-                </ul>
-            </div>
-
-            <h2>3. Subscriptions & In-App Purchases</h2>
-            <p>Certain features, including unlimited cloud/device project storage, export of AutoCAD (.DXF) and vector (.SVG) files, and advanced bespoke anthropometric exports, require an active subscription or a one-time purchase ("Pro Access").</p>
-            <ul>
-                <li><strong>Billing:</strong> Subscriptions are billed through your Apple ID account at confirmation of purchase.</li>
-                <li><strong>Auto-Renewal:</strong> Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the end of the current billing cycle.</li>
-                <li><strong>Management:</strong> You can manage and cancel your subscriptions anytime in your Apple ID Account Settings on your Apple device.</li>
-                <li><strong>Refunds:</strong> All purchases and refunds are processed and governed directly by Apple Inc. according to App Store policies.</li>
-            </ul>
-
-            <h2>4. User Content & Intellectual Property</h2>
-            <p>You retain full ownership, title, and all intellectual property rights to the 3D scans, floor plans, measurements, and CAD models you generate using Scan3d. All spatial scanning and 3D reconstruction happen locally on your device or under your direct control.</p>
-            <p>CraftApp retains all ownership, rights, and intellectual property in and to the Scan3d software, including logos, algorithms, user interfaces, and software code.</p>
-
-            <h2>5. Acceptable Use</h2>
-            <p>You agree not to:</p>
-            <ul>
-                <li>Scan individuals without their explicit informed consent.</li>
-                <li>Attempt to reverse engineer, decompile, extract source code, or disassemble the application or proprietary slicing algorithms.</li>
-                <li>Use the software in any manner that violates applicable privacy laws, surveillance regulations, or intellectual property rights.</li>
-            </ul>
-
-            <h2>6. Limitation of Liability</h2>
-            <p>To the maximum extent permitted by applicable law, CraftApp and its developers shall not be liable for any indirect, incidental, consequential, special, or punitive damages arising from the use of, or inability to use, our applications or accuracy discrepancies in estimated measurements.</p>
-
-            <h2>7. Contact & Support</h2>
-            <p>If you have any questions or concerns regarding these Terms of Service, please contact us at:</p>
-            <p>
-                <strong>CraftApp Team</strong><br>
-                Email: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--primary);">smartgroup.tq.global@gmail.com</a><br>
-                Website: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--primary);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
-            </p>
-
+            <h2>4. Ownership, Acceptable Use &amp; Liability</h2>
+            <p>You retain 100% ownership of all 3D models, blueprints, and PDF quotations you generate. You agree not to reverse engineer the app or scan private premises without authorization. To the maximum extent permitted by law, CraftApp is not liable for indirect damages or jobsite measurement variances.</p>
+            <h2>5. Contact &amp; Support</h2>
+            <p><strong>CraftApp Team</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
             <footer>
                 <p>&copy; 2026 CraftApp. All rights reserved. &bull; <a href="scan3d.privacy.html">Privacy Policy</a></p>
             </footer>
         </div>
 
-        
-        <!-- SPANISH CONTENT -->
+        <!-- DE CONTENT -->
+        <div id="content-de" lang="de" style="display: none;">
+            <header class="header">
+                <h1>Nutzungsbedingungen — Scan3d Room</h1>
+                <p class="subtitle">Gültig ab: 3. Dezember 2026 &bull; Zuletzt aktualisiert: 3. Dezember 2026</p>
+            </header>
+            <p>Willkommen bei <strong>Scan3d: LiDAR Grundriss &amp; CAD</strong> (<em>Scan3d Room</em>) von <strong>CraftApp</strong>. Durch das Herunterladen oder Nutzen der App akzeptieren Sie diese Bedingungen sowie die Standard-EULA von Apple.</p>
+            <h2>1. Leistungsbeschreibung</h2>
+            <p>Scan3d Room bietet lokale LiDAR-Raumvermessung (RoomPlan), Flächenscans, 3D-Lasermaßband, modulare Material- &amp; Lohnkalkulation (BOM), A4-PDF-Angebote mit Firmenlogo sowie CAD-Exporte (<code>.SVG</code>, <code>.DXF</code>, <code>.USDZ</code>, <code>.OBJ</code>).</p>
+            <h2>2. Haftungsausschluss für Bau- &amp; Ingenieurvermessung</h2>
+            <div class="highlight-box"><strong>Wichtiger Hinweis:</strong> Scan3d Room dient dem schnellen Aufmaß, der Raumplanung und der Vorkalkulation. Die App ersetzt <strong>keine</strong> amtliche Vermessung, Statik oder bauvorlageberechtigte Architekturpläne. Kritische Maße sind vor verbindlichen Materialbestellungen vor Ort zu prüfen.</div>
+            <h2>3. Abonnements &amp; In-App-Käufe (Scan3d Pro)</h2>
+            <ul>
+                <li><strong>Abrechnung &amp; Testphase:</strong> Die Belastung erfolgt über Ihre Apple-ID bei Kaufbestätigung bzw. nach Ablauf einer kostenlosen 3-Tage-Testphase (Jahresabo), sofern nicht mindestens 24 Stunden vorher gekündigt wird.</li>
+                <li><strong>Verlängerung &amp; Verwaltung:</strong> Abonnements verlängern sich automatisch. Verwaltung und Kündigung erfolgen jederzeit unter <em>iOS-Einstellungen &gt; Apple-Account &gt; Abonnements</em>. Erstattungen regelt Apple Inc.</li>
+            </ul>
+            <h2>4. Eigentum, Nutzung &amp; Haftungsbegrenzung</h2>
+            <p>Alle erstellten 3D-Modelle, Grundrisse und PDF-Angebote bleiben vollständig Ihr Eigentum. Reverse Engineering und unbefugtes Scannen fremder Räume sind untersagt. Soweit gesetzlich zulässig, haftet CraftApp nicht für mittelbare Schäden oder Messabweichungen.</p>
+            <h2>5. Kontakt</h2>
+            <p><strong>CraftApp Team</strong><br>E-Mail: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 CraftApp. Alle Rechte vorbehalten. &bull; <a href="scan3d.privacy.html">Datenschutzrichtlinie</a></p>
+            </footer>
+        </div>
+
+        <!-- JA CONTENT -->
+        <div id="content-ja" lang="ja" style="display: none;">
+            <header class="header">
+                <h1>利用規約 — Scan3d Room</h1>
+                <p class="subtitle">発効日: 2026年12月3日 &bull; 最終更新日: 2026年12月3日</p>
+            </header>
+            <p><strong>CraftApp</strong>が提供する<strong>Scan3d: LiDAR間取り図・3D測量</strong>（<em>Scan3d Room</em>）をご利用いただきありがとうございます。本アプリをダウンロード・使用することにより、本規約およびApple標準EULAに同意したものとみなされます。</p>
+            <h2>1. サービス内容</h2>
+            <p>本アプリは、端末内LiDARスキャン（RoomPlan）、床面積計測、3Dレーザーメジャー、モジュール式見積作成（BOM）、ロゴ入りA4 PDF出力、および2D/3D CAD出力（<code>.SVG</code>、<code>.DXF</code>、<code>.USDZ</code>、<code>.OBJ</code>）を提供します。</p>
+            <h2>2. 建築・測量に関する免責事項</h2>
+            <div class="highlight-box"><strong>重要なお知らせ：</strong>本アプリは概算測量・内装計画・事前見積作成を目的としています。法定測量・建築士による確認申請図面・構造計算の代替となるものではありません。資材発注や施工前には必ず現場で重要寸法を再確認してください。</div>
+            <h2>3. サブスクリプションおよびアプリ内課金（Scan3d Pro）</h2>
+            <ul>
+                <li><strong>課金と無料トライアル：</strong>購入確定時（または年額プランの3日間無料トライアル終了時）にApple IDへ課金されます。</li>
+                <li><strong>自動更新と管理：</strong>期間終了の24時間前までに自動更新をオフにしない限り自動的に更新されます。管理・解約は<em>iOS「設定」&gt;「Apple Account」&gt;「サブスクリプション」</em>からいつでも行えます。返金はApple Inc.のポリシーに従います。</li>
+            </ul>
+            <h2>4. 知的財産権および責任の制限</h2>
+            <p>作成した3Dモデル・図面・PDF見積書の権利はすべてお客様に帰属します。リバースエンジニアリングおよび無断撮影は禁止されています。法律で認められる最大限の範囲で、計測誤差に起因する間接損害について当社は責任を負いません。</p>
+            <h2>5. お問い合わせ</h2>
+            <p><strong>CraftApp チーム</strong><br>メール: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>ウェブサイト: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 CraftApp. All rights reserved. &bull; <a href="scan3d.privacy.html">プライバシーポリシー</a></p>
+            </footer>
+        </div>
+
+        <!-- FR CONTENT -->
+        <div id="content-fr" lang="fr" style="display: none;">
+            <header class="header">
+                <h1>Conditions d'Utilisation — Scan3d Room</h1>
+                <p class="subtitle">Date d'effet : 3 décembre 2026 &bull; Dernière mise à jour : 3 décembre 2026</p>
+            </header>
+            <p>Bienvenue dans <strong>Scan3d: Plan LiDAR 3D &amp; Devis</strong> (<em>Scan3d Room</em>), développé par <strong>CraftApp</strong>. En téléchargeant ou en utilisant l'application, vous acceptez ces conditions ainsi que le CLUF standard d'Apple.</p>
+            <h2>1. Description du Service</h2>
+            <p>Scan3d Room propose le scan 3D LiDAR (RoomPlan), le métré de sols, le télémètre laser 3D, le chiffrage modulaire matériaux + pose (BOM), l'export PDF A4 avec logo et l'export CAD 2D/3D (<code>.SVG</code>, <code>.DXF</code>, <code>.USDZ</code>, <code>.OBJ</code>).</p>
+            <h2>2. Avertissement Technique &amp; Chantier</h2>
+            <div class="highlight-box"><strong>Avis Important :</strong> Scan3d Room est destiné aux relevés préliminaires, à l'aménagement et aux devis estimatifs. L'application ne remplace <strong>pas</strong> un géomètre-expert ni un plan d'architecte certifié. Vérifiez toujours les cotes critiques sur chantier avant toute commande définitive.</div>
+            <h2>3. Abonnements &amp; Achats Intégrés (Scan3d Pro)</h2>
+            <ul>
+                <li><strong>Facturation &amp; Essai Gratuit :</strong> Le paiement est débité via votre compte Apple ID (ou à l'issue de l'essai gratuit de 3 jours sur le plan annuel sauf résiliation au moins 24 h avant).</li>
+                <li><strong>Renouvellement &amp; Gestion :</strong> Renouvellement automatique sauf désactivation 24 h avant l'échéance dans <em>Réglages iOS &gt; Compte Apple &gt; Abonnements</em>. Les remboursements sont traités par Apple Inc.</li>
+            </ul>
+            <h2>4. Propriété &amp; Responsabilité</h2>
+            <p>Vous conservez 100% de la propriété de vos modèles 3D, plans et devis PDF. L'ingénierie inverse et le scan sans autorisation sont interdits. Dans les limites légales, CraftApp décline toute responsabilité pour les dommages indirects ou tolérances de mesure.</p>
+            <h2>5. Contact</h2>
+            <p><strong>Équipe CraftApp</strong><br>E-mail : <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Site web : <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 CraftApp. Tous droits réservés. &bull; <a href="scan3d.privacy.html">Politique de Confidentialité</a></p>
+            </footer>
+        </div>
+
+        <!-- ES CONTENT -->
         <div id="content-es" lang="es" style="display: none;">
             <header class="header">
-                <h1>Términos de Servicio</h1>
-                <p class="subtitle">Fecha de entrada en vigor: 28 de noviembre de 2026 &bull; Última actualización: 30 de noviembre de 2026</p>
+                <h1>Términos de Servicio — Scan3d Room</h1>
+                <p class="subtitle">Fecha de entrada en vigor: 3 de diciembre de 2026 &bull; Última actualización: 3 de diciembre de 2026</p>
             </header>
-
-            <section>
-                <p>Bienvenido a <strong>Scan3d Suite</strong>, desarrollada por <strong>CraftApp</strong> ("nosotros", "nuestro" o "la Compañía"). Al descargar, instalar o utilizar <strong>Scan3d: LiDAR Floor Plan & CAD</strong> o <strong>Scan3d - Body Measure & Sizing</strong>, usted acepta quedar vinculado por estos Términos de Servicio ("Términos") y por el Contrato de Licencia de Usuario Final Estándar de Apple (EULA).</p>
-            </section>
-
-            <div class="terms-grid">
-                <div class="term-card">
-                    <h3>1. Licencia de Uso</h3>
-                    <p>Le otorgamos una licencia revocable, no exclusiva, intransferible y limitada para usar la aplicación en dispositivos Apple vinculados a su cuenta de Apple ID.</p>
-                </div>
-                <div class="term-card">
-                    <h3>2. Medición y Tolerancias</h3>
-                    <p>Las mediciones por LiDAR y visión 3D proporcionan referencias de alta precisión, pero el usuario debe verificar las cotas críticas en obra antes de cortes estructurales.</p>
-                </div>
-                <div class="term-card">
-                    <h3>3. Suscripción y Pagos</h3>
-                    <p>Las funciones Pro se renuevan automáticamente salvo cancelación al menos 24 horas antes del vencimiento a través de los ajustes de Apple ID.</p>
-                </div>
-            </div>
-
-            <h2>1. Concesión de Licencia</h2>
-            <p>CraftApp le concede una licencia personal, no transferible y de alcance mundial para utilizar el software de conformidad con estos Términos. Queda prohibido descompilar, realizar ingeniería inversa, distribuir o sublicenciar el software o sus algoritmos propietarios de escaneo 3D.</p>
-
-            <h2>2. Uso de Herramientas de Medición y Responsabilidad Profesional</h2>
-            <p>Nuestras aplicaciones incorporan sensores de última generación (Apple RoomPlan, sensor LiDAR y algoritmos de corte antropométrico). Si bien la precisión habitual se sitúa en rangos milimétricos bajo condiciones óptimas:</p>
+            <p>Bienvenido a <strong>Scan3d: Planos LiDAR y CAD</strong> (<em>Scan3d Room</em>), desarrollada por <strong>CraftApp</strong>. Al descargar o usar la aplicación, acepta estos Términos y el EULA estándar de Apple.</p>
+            <h2>1. Descripción del Servicio</h2>
+            <p>Scan3d Room ofrece escaneo LiDAR (RoomPlan), medición de suelos, cinta láser 3D, presupuesto modular de materiales y mano de obra (BOM), exportación PDF A4 con logotipo y planos CAD (<code>.SVG</code>, <code>.DXF</code>, <code>.USDZ</code>, <code>.OBJ</code>).</p>
+            <h2>2. Aviso de Ingeniería y Obra</h2>
+            <div class="highlight-box"><strong>Aviso Importante:</strong> Scan3d Room está diseñada para estimaciones espaciales, interiorismo y presupuestos preliminares. <strong>No</strong> sustituye planos visados por arquitectos ni levantamientos topográficos oficiales. Verifique siempre cotas críticas en obra antes de pedidos definitivos.</div>
+            <h2>3. Suscripciones y Compras (Scan3d Pro)</h2>
             <ul>
-                <li>Los contratistas, arquitectos y profesionales deben realizar verificaciones in situ de cotas críticas antes de pedidos irrevocables de materiales de gran escala.</li>
-                <li>CraftApp no asume responsabilidad por discrepancias resultantes de superficies reflectantes extremas, iluminación deficiente o movimientos indebidos durante la captura.</li>
+                <li><strong>Facturación y Prueba Gratuita:</strong> El cargo se realiza en su Apple ID al confirmar (o al finalizar la prueba gratuita de 3 días del plan anual salvo cancelación 24 horas antes).</li>
+                <li><strong>Gestión y Reembolsos:</strong> Renovación automática gestionable en <em>Ajustes de iOS &gt; Cuenta de Apple &gt; Suscripciones</em>. Apple Inc. gestiona directamente los reembolsos.</li>
             </ul>
-
-            <h2>3. Términos de Suscripción (Scan3d Pro)</h2>
-            <p>La aplicación ofrece planes de suscripción autorenovables y opciones de compra única vitalicia:</p>
-            <ul>
-                <li><strong>Suscripción Mensual / Anual:</strong> El pago se cargará a su cuenta de Apple ID en la confirmación de la compra. La suscripción se renueva automáticamente a menos que se desactive la renovación automática al menos 24 horas antes del final del período actual.</li>
-                <li><strong>Período de Prueba Gratuito:</strong> Cualquier parte no utilizada de un período de prueba gratuito se perderá al adquirir una suscripción.</li>
-                <li><strong>Gestión y Cancelación:</strong> Puede gestionar o cancelar sus suscripciones en cualquier momento desde los <em>Ajustes de iOS &gt; Cuenta de Apple &gt; Suscripciones</em>.</li>
-            </ul>
-
-            <h2>4. Exportación de Archivos y Propiedad Intelectual</h2>
-            <p>Usted conserva la propiedad total de todos los modelos 3D (USDZ, OBJ), planos 2D (SVG, DXF), presupuestos en PDF y fichas técnicas que genere con la aplicación. CraftApp no reclama ningún derecho de propiedad sobre sus proyectos o diseños.</p>
-
-            <h2>5. Limitación de Responsabilidad</h2>
-            <p>En la máxima medida permitida por la ley aplicable, CraftApp y sus desarrolladores no serán responsables de daños indirectos, incidentales, punitivos o consecuentes derivados del uso o imposibilidad de uso del software.</p>
-
-            <h2>6. Legislación Aplicable y Jurisdicción</h2>
-            <p>Estos Términos se regirán e interpretarán de conformidad con las leyes vigentes, sin perjuicio de los derechos irrenunciables que le correspondan como consumidor en su país de residencia.</p>
-
-            <h2>7. Contacto y Asistencia Técnica</h2>
-            <p>Para cualquier consulta o solicitud de soporte relacionada con estos Términos de Servicio:</p>
-            <p>
-                <strong>Equipo CraftApp</strong><br>
-                Correo electrónico: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--primary);">smartgroup.tq.global@gmail.com</a><br>
-                Sitio web: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--primary);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
-            </p>
-
+            <h2>4. Propiedad Intelectual y Responsabilidad</h2>
+            <p>Usted conserva el 100% de la propiedad de sus modelos 3D, planos y presupuestos PDF. Queda prohibida la ingeniería inversa. En la medida permitida por la ley, CraftApp no responde por daños indirectos ni tolerancias de medición.</p>
+            <h2>5. Contacto</h2>
+            <p><strong>Equipo CraftApp</strong><br>Correo electrónico: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Sitio web: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
             <footer>
                 <p>&copy; 2026 CraftApp. Todos los derechos reservados. &bull; <a href="scan3d.privacy.html">Política de Privacidad</a></p>
             </footer>
         </div>
 
-        <!-- VIETNAMESE CONTENT -->
-        <div id="content-vi" lang="vi">
+        <!-- VI CONTENT -->
+        <div id="content-vi" lang="vi" style="display: none;">
             <header class="header">
-                <h1>Điều Khoản Dịch Vụ</h1>
-                <p class="subtitle">Ngày hiệu lực: 28 tháng 11, 2026 &bull; Cập nhật lần cuối: 28 tháng 11, 2026</p>
+                <h1>Điều Khoản Dịch Vụ — Scan3d Room</h1>
+                <p class="subtitle">Ngày hiệu lực: 03 tháng 12, 2026 &bull; Cập nhật lần cuối: 03 tháng 12, 2026</p>
             </header>
-
-            <section>
-                <p>Chào mừng bạn đến với bộ ứng dụng <strong>Scan3d Suite</strong> (bao gồm <em>Scan3d: LiDAR Room Plan & CAD</em>, <em>Scan3d - Body Measure & Sizing</em> và các công cụ đồng hành liên quan), được phát triển và vận hành bởi <strong>CraftApp</strong> ("chúng tôi").</p>
-                
-                <p>Bằng việc tải xuống, cài đặt, truy cập hoặc sử dụng bất kỳ ứng dụng Scan3d nào, bạn đồng ý tuân thủ các Điều Khoản Dịch Vụ này ("Điều Khoản") và Thỏa Thuận Cấp Phép Người Dùng Cuối Tiêu Chuẩn (EULA) của Apple. Nếu bạn không đồng ý với các điều khoản này, vui lòng ngừng sử dụng ứng dụng.</p>
-            </section>
-
+            <p>Chào mừng bạn đến với <strong>Scan3d: Đo Nhà &amp; Mặt Bằng 3D</strong> (<em>Scan3d Room</em>) do <strong>CraftApp</strong> phát triển. Khi tải xuống và sử dụng ứng dụng, bạn đồng ý với Điều khoản này và EULA tiêu chuẩn của Apple.</p>
             <h2>1. Mô Tả Dịch Vụ</h2>
-            <p>Scan3d cung cấp các công cụ thực tế tăng cường (AR), quét LiDAR, vẽ mặt bằng CAD, may đo mặt cắt 3D cơ thể và dựng mô hình 3D trên hệ điều hành iOS, iPadOS và macOS. Dịch vụ bao gồm:</p>
+            <p>Scan3d Room cung cấp công cụ quét phòng LiDAR (RoomPlan), đo diện tích sàn, thước đo laser 3D, lập dự toán vật tư &amp; nhân công theo module (BOM), xuất báo giá A4 PDF kèm logo và xuất bản vẽ CAD 2D/3D (<code>.SVG</code>, <code>.DXF</code>, <code>.USDZ</code>, <code>.OBJ</code>).</p>
+            <h2>2. Khước Từ Trách Nhiệm Kỹ Thuật</h2>
+            <div class="highlight-box"><strong>Lưu ý quan trọng:</strong> Ứng dụng phục vụ khảo sát hiện trạng, thiết kế nội thất và bóc tách dự toán sơ bộ, <strong>không</strong> thay thế hồ sơ đo đạc địa chính pháp lý hay bản vẽ kết cấu có dấu kiến trúc sư. Nhà thầu cần kiểm tra lại kích thước quan trọng trước khi đặt vật tư số lượng lớn.</div>
+            <h2>3. Gói Đăng Ký &amp; In-App Purchase (Scan3d Pro)</h2>
             <ul>
-                <li><strong>Scan3d Room:</strong> Quét phòng bằng LiDAR RoomPlan, đo khoảng cách milimet, dựng mặt bằng 2D/3D, thước đo laser 3D và xuất file vector CAD (SVG, DXF, USDZ).</li>
-                <li><strong>Scan3d Tailor:</strong> Quét 3D nhân trắc học cơ thể qua camera/LiDAR, cắt lớp mặt cắt ngang cơ thể, quản lý hồ sơ khách hàng may đo và xuất phiếu số đo thời trang.</li>
+                <li><strong>Thanh toán &amp; Dùng thử 3 ngày:</strong> Khoản phí được tính qua Apple ID khi xác nhận (hoặc sau khi hết 3 ngày dùng thử miễn phí của gói Năm trừ khi hủy trước ít nhất 24 giờ).</li>
+                <li><strong>Quản lý &amp; Hoàn tiền:</strong> Gói tự động gia hạn; bạn có thể hủy bất cứ lúc nào tại <em>Cài đặt iOS &gt; Tài khoản Apple &gt; Gói đăng ký</em>. Mọi yêu cầu hoàn tiền do Apple Inc. xử lý.</li>
             </ul>
-
-            <h2>2. Khước Từ Trách Nhiệm Y Tế & Kỹ Thuật</h2>
-            <div class="highlight-box">
-                <strong>Lưu ý quan trọng:</strong> Scan3d được thiết kế phục vụ cho mục đích khảo sát không gian sơ bộ, thiết kế nội thất và may đo thời trang. Mặc dù ứng dụng sử dụng cảm biến và thuật toán tiên tiến:
-                <ul style="margin: 8px 0 0 20px;">
-                    <li>Ứng dụng <strong>không</strong> phải là thiết bị y tế hay công cụ chẩn đoán sức khỏe có chứng nhận.</li>
-                    <li>Ứng dụng <strong>không</strong> thay thế cho công tác đo đạc địa chính có chứng chỉ pháp lý hoặc hồ sơ khảo sát kết cấu có đóng dấu của kiến trúc sư trưởng.</li>
-                </ul>
-            </div>
-
-            <h2>3. Gói Đăng Ký & Mua Trong Ứng Dụng (In-App Purchases)</h2>
-            <p>Một số tính năng nâng cao, bao gồm lưu trữ dự án không giới hạn, xuất bản vẽ kỹ thuật (.DXF, .SVG) và xuất số đo chuyên nghiệp, yêu cầu gói thành viên có phí ("Gói Pro"):</p>
-            <ul>
-                <li><strong>Thanh toán:</strong> Các khoản thanh toán gói đăng ký được trừ trực tiếp qua tài khoản Apple ID của bạn tại thời điểm xác nhận mua hàng.</li>
-                <li><strong>Tự động gia hạn:</strong> Gói thuê bao sẽ tự động gia hạn trừ khi bạn tắt tính năng tự gia hạn ít nhất 24 giờ trước khi kết thúc kỳ hạn hiện tại.</li>
-                <li><strong>Quản lý:</strong> Bạn có thể quản lý và hủy đăng ký bất cứ lúc nào trong mục Cài đặt Tài khoản Apple ID trên thiết bị Apple của mình.</li>
-                <li><strong>Hoàn tiền:</strong> Mọi giao dịch và yêu cầu hoàn tiền được xử lý trực tiếp bởi Apple Inc. theo chính sách của App Store.</li>
-            </ul>
-
-            <h2>4. Quyền Sở Hữu Nội Dung & Quyền Sở Hữu Trí Tuệ</h2>
-            <p>Bạn giữ toàn quyền sở hữu, bản quyền và toàn bộ quyền sở hữu trí tuệ đối với các mô hình quét 3D, mặt bằng, số đo may và tệp CAD do bạn tạo ra bằng Scan3d. Mọi quy trình xử lý 3D diễn ra cục bộ trên máy của bạn.</p>
-            <p>CraftApp sở hữu toàn bộ bản quyền đối với phần mềm Scan3d, bao gồm logo thương hiệu, giao diện người dùng, mã nguồn và thuật toán xử lý dữ liệu.</p>
-
-            <h2>5. Tiêu Chuẩn Sử Dụng Hợp Lý</h2>
-            <p>Bạn cam kết không:</p>
-            <ul>
-                <li>Quét hình ảnh hoặc cơ thể cá nhân người khác khi chưa có sự đồng thuận rõ ràng của họ.</li>
-                <li>Cố ý dịch ngược mã nguồn (reverse engineer), decompile hoặc trích xuất thuật toán cắt lớp may đo độc quyền của ứng dụng.</li>
-                <li>Sử dụng ứng dụng vi phạm các quy định pháp luật về bảo vệ quyền riêng tư cá nhân và an ninh dữ liệu.</li>
-            </ul>
-
-            <h2>6. Giới Hạn Trách Nhiệm Pháp Lý</h2>
-            <p>Trong giới hạn tối đa mà pháp luật cho phép, CraftApp và đội ngũ phát triển không chịu trách nhiệm đối với bất kỳ thiệt hại gián tiếp, ngẫu nhiên hoặc các sai lệch do dung sai đo đạc thực tế phát sinh trong quá trình sử dụng phần mềm.</p>
-
-            <h2>7. Thông Tin Liên Hệ & Hỗ Trợ</h2>
-            <p>Nếu bạn có bất kỳ câu hỏi hoặc góp ý nào về Điều Khoản Dịch Vụ này, vui lòng liên hệ:</p>
-            <p>
-                <strong>Đội ngũ CraftApp</strong><br>
-                Email: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--primary);">smartgroup.tq.global@gmail.com</a><br>
-                Website: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--primary);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
-            </p>
-
+            <h2>4. Quyền Sở Hữu &amp; Giới Hạn Trách Nhiệm</h2>
+            <p>Bạn giữ 100% quyền sở hữu mọi mô hình 3D, bản vẽ và báo giá PDF tạo ra. Nghiêm cấm dịch ngược mã nguồn hoặc quét trái phép không gian riêng tư. CraftApp không chịu trách nhiệm đối với thiệt hại gián tiếp phát sinh từ sai số đo đạc.</p>
+            <h2>5. Thông Tin Liên Hệ</h2>
+            <p><strong>Đội ngũ CraftApp</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
             <footer>
                 <p>&copy; 2026 CraftApp. Đã đăng ký bản quyền. &bull; <a href="scan3d.privacy.html">Chính Sách Bảo Mật</a></p>
             </footer>
         </div>
     </div>
 
-        <script>
-        function setLanguage(lang) {
-            const isVi = lang === 'vi';
-            const isEs = lang === 'es';
-            const isEn = lang === 'en';
-            
-            document.getElementById('content-en').style.display = isEn ? 'block' : 'none';
-            document.getElementById('content-es').style.display = isEs ? 'block' : 'none';
-            document.getElementById('content-vi').style.display = isVi ? 'block' : 'none';
-            
-            document.getElementById('btn-en').classList.toggle('active', isEn);
-            document.getElementById('btn-es').classList.toggle('active', isEs);
-            document.getElementById('btn-vi').classList.toggle('active', isVi);
+    <script>
+        const SUPPORTED = ['en', 'de', 'ja', 'fr', 'es', 'vi'];
+        const TITLES = {'en': 'Terms of Service - Scan3d Room', 'de': 'Nutzungsbedingungen - Scan3d Room', 'ja': '利用規約 - Scan3d Room', 'fr': "Conditions d'Utilisation - Scan3d Room", 'es': 'Términos de Servicio - Scan3d Room', 'vi': 'Điều Khoản Dịch Vụ - Scan3d Room'};
+        const BADGES = {'en': 'Legal Agreement', 'de': 'Nutzungsbedingungen', 'ja': '利用規約', 'fr': 'Accord Légal', 'es': 'Acuerdo Legal', 'vi': 'Thỏa Thuận Pháp Lý'};
 
-            if (isEs) {
-                document.getElementById('legal-badge').innerText = 'Acuerdo Legal';
-                document.title = 'Términos de Servicio - Scan3d Suite';
-            } else if (isVi) {
-                document.getElementById('legal-badge').innerText = 'Thỏa thuận pháp lý';
-                document.title = 'Điều Khoản Dịch Vụ - Scan3d Suite';
-            } else {
-                document.getElementById('legal-badge').innerText = 'Legal Agreement';
-                document.title = 'Terms of Service - Scan3d Suite';
-            }
-            
-            localStorage.setItem('scan3d_lang', lang);
+        function setLanguage(lang) {
+            const code = SUPPORTED.includes(lang) ? lang : 'en';
+            SUPPORTED.forEach(c => {
+                const el = document.getElementById('content-' + c);
+                const btn = document.getElementById('btn-' + c);
+                if (el) el.style.display = (c === code) ? 'block' : 'none';
+                if (btn) btn.classList.toggle('active', c === code);
+            });
+            document.getElementById('page-badge').innerText = BADGES[code] || BADGES['en'];
+            document.title = TITLES[code] || TITLES['en'];
+            document.documentElement.lang = code;
+            try { localStorage.setItem('scan3d_room_lang', code); } catch (e) {}
         }
 
-        // Auto-detect browser language or load saved preference
         (function() {
-            const saved = localStorage.getItem('scan3d_lang');
-            if (saved) {
-                setLanguage(saved);
-            } else {
-                const userLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-                if (userLang.startsWith('vi')) {
-                    setLanguage('vi');
-                } else if (userLang.startsWith('es')) {
-                    setLanguage('es');
-                } else {
-                    setLanguage('en');
-                }
+            const params = new URLSearchParams(window.location.search);
+            const q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+            if (SUPPORTED.includes(q)) {
+                setLanguage(q);
+                return;
             }
+            try {
+                const saved = localStorage.getItem('scan3d_room_lang');
+                if (saved && SUPPORTED.includes(saved)) {
+                    setLanguage(saved);
+                    return;
+                }
+            } catch (e) {}
+            const nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase().slice(0, 2);
+            setLanguage(SUPPORTED.includes(nav) ? nav : 'en');
         })();
     </script>
 </body>

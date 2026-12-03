@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Scan3d Suite</title>
+    <title>Privacy Policy - Scan3d Room</title>
     <style>
         :root {
             --primary: #34C759;
@@ -31,28 +31,23 @@
             }
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
 
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
             background-color: var(--bg-color);
             color: var(--text-main);
             line-height: 1.65;
-            padding: 40px 20px;
+            padding: 36px 16px;
         }
 
         .container {
-            max-width: 820px;
+            max-width: 840px;
             margin: 0 auto;
             background: var(--surface);
             border: 1px solid var(--border);
             border-radius: 14px;
-            padding: 48px;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            padding: 44px;
             position: relative;
         }
 
@@ -60,24 +55,27 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
             margin-bottom: 24px;
         }
 
         .badge {
             display: inline-block;
-            background: rgba(52, 199, 89, 0.15);
+            background: color-mix(in srgb, var(--primary) 16%, transparent);
             color: var(--primary);
             padding: 4px 12px;
             border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
+            font-size: 0.82rem;
+            font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 0.5px;
         }
 
-        /* Language Switcher */
         .lang-switch {
             display: inline-flex;
+            flex-wrap: wrap;
+            gap: 2px;
             background: var(--btn-bg);
             border: 1px solid var(--border);
             border-radius: 20px;
@@ -88,9 +86,9 @@
             background: transparent;
             border: none;
             color: var(--text-muted);
-            padding: 4px 14px;
+            padding: 4px 11px;
             border-radius: 16px;
-            font-size: 0.85rem;
+            font-size: 0.8rem;
             font-weight: 600;
             cursor: pointer;
             transition: all 0.2s ease;
@@ -99,7 +97,6 @@
         .lang-btn.active {
             background: var(--primary);
             color: #ffffff;
-            box-shadow: 0 2px 6px rgba(52, 199, 89, 0.3);
         }
 
         .lang-btn:hover:not(.active) {
@@ -107,370 +104,330 @@
         }
 
         .header {
-            margin-bottom: 32px;
+            margin-bottom: 28px;
             border-bottom: 1px solid var(--border);
-            padding-bottom: 24px;
+            padding-bottom: 20px;
         }
 
         h1 {
-            font-size: 2.2rem;
+            font-size: 2.05rem;
             font-weight: 700;
             margin-bottom: 8px;
-            letter-spacing: -0.5px;
+            letter-spacing: -0.4px;
         }
 
         .subtitle {
             color: var(--text-muted);
-            font-size: 0.95rem;
+            font-size: 0.92rem;
         }
 
         h2 {
-            font-size: 1.35rem;
+            font-size: 1.28rem;
             font-weight: 600;
-            margin-top: 32px;
-            margin-bottom: 12px;
+            margin-top: 28px;
+            margin-bottom: 10px;
             color: var(--text-main);
             border-bottom: 1px solid var(--border);
             padding-bottom: 6px;
         }
 
-        p {
-            margin-bottom: 16px;
-            color: var(--text-main);
-        }
-
-        ul {
-            margin: 12px 0 16px 24px;
-            color: var(--text-main);
-        }
-
-        li {
-            margin-bottom: 8px;
+        p { margin-bottom: 14px; color: var(--text-main); }
+        ul { margin: 10px 0 14px 22px; color: var(--text-main); }
+        li { margin-bottom: 7px; }
+        code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.88em;
+            padding: 1px 5px;
+            border-radius: 4px;
+            background: var(--btn-bg);
         }
 
         .privacy-pillar {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 16px;
-            margin: 24px 0;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 14px;
+            margin: 22px 0;
         }
 
         .pillar-card {
-            background: rgba(255, 255, 255, 0.03);
+            background: rgba(127, 127, 127, 0.06);
             border: 1px solid var(--border);
             border-radius: 10px;
-            padding: 20px;
+            padding: 18px;
         }
 
         .pillar-card h3 {
-            font-size: 1.05rem;
-            margin-bottom: 8px;
+            font-size: 1.0rem;
+            margin-bottom: 6px;
             color: var(--primary);
         }
 
         .pillar-card p {
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--text-muted);
             margin: 0;
         }
 
         .highlight-box {
-            background: rgba(52, 199, 89, 0.08);
+            background: color-mix(in srgb, var(--primary) 9%, transparent);
             border-left: 4px solid var(--primary);
-            padding: 16px 20px;
+            padding: 15px 18px;
             border-radius: 6px;
-            margin: 20px 0;
-            font-size: 0.95rem;
+            margin: 18px 0;
+            font-size: 0.94rem;
         }
 
         footer {
-            margin-top: 48px;
-            padding-top: 24px;
+            margin-top: 40px;
+            padding-top: 20px;
             border-top: 1px solid var(--border);
-            font-size: 0.9rem;
+            font-size: 0.88rem;
             color: var(--text-muted);
             text-align: center;
         }
 
-        footer a {
+        footer a, a.link {
             color: var(--accent);
             text-decoration: none;
         }
 
-        footer a:hover {
-            text-decoration: underline;
-        }
+        footer a:hover, a.link:hover { text-decoration: underline; }
 
-        /* Language Content Visibility */
-        [lang="vi"] {
-            display: none;
+        @media (max-width: 600px) {
+            .container { padding: 24px 18px; }
+            h1 { font-size: 1.6rem; }
         }
     </style>
 </head>
 <body>
     <div class="container">
         <div class="top-bar">
-            <span class="badge" id="privacy-badge">Privacy First</span>
+            <span class="badge" id="page-badge">Privacy First</span>
             <div class="lang-switch">
-                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">English</button>
-                <button class="lang-btn" id="btn-es" onclick="setLanguage('es')">Español</button>
-                <button class="lang-btn" id="btn-vi" onclick="setLanguage('vi')">Tiếng Việt</button>
+                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">EN</button>
+                <button class="lang-btn" id="btn-de" onclick="setLanguage('de')">DE</button>
+                <button class="lang-btn" id="btn-ja" onclick="setLanguage('ja')">日本語</button>
+                <button class="lang-btn" id="btn-fr" onclick="setLanguage('fr')">FR</button>
+                <button class="lang-btn" id="btn-es" onclick="setLanguage('es')">ES</button>
+                <button class="lang-btn" id="btn-vi" onclick="setLanguage('vi')">VI</button>
             </div>
         </div>
 
-        <!-- ENGLISH CONTENT -->
-        <div id="content-en" lang="en">
+        <!-- EN CONTENT -->
+        <div id="content-en" lang="en" style="display: block;">
             <header class="header">
-                <h1>Privacy Policy</h1>
-                <p class="subtitle">Effective Date: November 28, 2026 &bull; Last updated: November 28, 2026</p>
+                <h1>Privacy Policy — Scan3d Room</h1>
+                <p class="subtitle">Effective Date: December 3, 2026 &bull; Last updated: December 3, 2026</p>
             </header>
-
-            <section>
-                <p>At <strong>CraftApp</strong> ("we", "our", or "us"), we are committed to protecting your privacy. This Privacy Policy explains how our applications (<strong>Scan3d: LiDAR Room Plan & CAD</strong> and <strong>Scan3d - Body Measure & Sizing</strong>) handle information when you use our software.</p>
-            </section>
-
+            <p>At <strong>CraftApp</strong> ("we", "our", or "us"), we are committed to protecting your privacy. This Privacy Policy explains how <strong>Scan3d: LiDAR Floor Plan &amp; CAD</strong> (<em>Scan3d Room</em>) processes spatial data, camera feeds, contractor profiles, and project files on your iPhone and iPad.</p>
             <div class="privacy-pillar">
-                <div class="pillar-card">
-                    <h3>100% On-Device Processing</h3>
-                    <p>All camera streams, LiDAR point clouds, and 3D mesh analyses are computed locally on your device hardware.</p>
-                </div>
-                <div class="pillar-card">
-                    <h3>Zero Biometric Selling</h3>
-                    <p>We do not sell, rent, monetize, or broker body measurements or spatial scan data to any third parties or advertisers.</p>
-                </div>
-                <div class="pillar-card">
-                    <h3>No Account Required</h3>
-                    <p>You can scan, calculate measurements, and export files immediately without creating an account or logging in.</p>
-                </div>
+                <div class="pillar-card"><h3>100% On-Device Processing</h3><p>All RoomPlan LiDAR scans, floor meshes, and 2D/3D CAD calculations execute locally on your device.</p></div>
+                <div class="pillar-card"><h3>Zero Data Selling</h3><p>We never sell, rent, or transmit your floor plans, room scans, or client quotations to third parties.</p></div>
+                <div class="pillar-card"><h3>No Account Required</h3><p>Scan rooms, calculate BOM materials, and export A4 PDFs immediately without creating an account.</p></div>
             </div>
-
-            <h2>1. Information We Access & Process</h2>
-            
-            <p><strong>A. Camera and LiDAR Sensor Data</strong></p>
-            <p>With your explicit permission, our apps access your device's camera and LiDAR sensor (via Apple ARKit and RoomPlan frameworks):</p>
+            <h2>1. Information We Access &amp; Process</h2>
             <ul>
-                <li><strong>Scan3d Room:</strong> Uses LiDAR depth data and spatial camera feeds to detect walls, doors, windows, and calculate surface areas. This processing is performed entirely in device memory.</li>
-                <li><strong>Scan3d Tailor:</strong> Extracts 3D body contour silhouettes and cross-sectional circumference rings for sizing calculations. Raw video streams are processed in real-time and are <strong>not</strong> recorded, uploaded, or transmitted to external servers.</li>
+                <li><strong>Camera &amp; LiDAR Sensor (ARKit / RoomPlan):</strong> Used solely to detect walls, doors, windows, floor planes, and real-world dimensions in local memory. Raw video streams are never recorded or uploaded.</li>
+                <li><strong>Photos Library (Optional):</strong> Accessed only when you pick a company logo image for your A4 PDF quotations via Apple's system picker.</li>
+                <li><strong>Local Project &amp; Quotation Storage:</strong> All 3D scans (<code>.USDZ</code>, <code>.OBJ</code>), 2D blueprints (<code>.SVG</code>, <code>.DXF</code>), modular BOM quotations, and contractor branding details stay strictly inside your device sandbox (and private iCloud backup if enabled).</li>
             </ul>
-
-            <p><strong>B. Stored Project Data</strong></p>
-            <p>All scanned rooms, client profiles, anthropometric measurement records, and exported 3D CAD files (.SVG, .DXF, .USDZ, .OBJ) are saved exclusively in your device's local application sandbox or your private iCloud Drive container (if you choose to enable iCloud synchronization).</p>
-
-            <h2>2. Third-Party Services and In-App Purchases</h2>
+            <h2>2. In-App Purchases &amp; Diagnostics</h2>
             <ul>
-                <li><strong>Apple StoreKit:</strong> All subscription processing, payment transactions, and receipt verifications are conducted directly by Apple Inc. We do not collect or store your credit card, billing address, or payment credentials.</li>
-                <li><strong>Analytics & Diagnostics:</strong> We may receive anonymized crash reports and aggregated performance diagnostics provided by Apple (via App Store Connect / Xcode Organizer) if you have opted in to share analytics with developers in iOS Settings. These reports contain no personally identifiable or spatial scanning data.</li>
+                <li><strong>Apple StoreKit 2:</strong> Subscriptions (including the 3-day free trial on Yearly) and billing are processed directly by Apple Inc. CraftApp never accesses your credit card or Apple ID credentials.</li>
+                <li><strong>Crash Diagnostics (Opt-In):</strong> Anonymized crash reports from Apple App Store Connect contain no room scans or personal project files.</li>
             </ul>
-
-            <h2>3. Data Retention and Deletion</h2>
-            <p>Because your scans and client records are stored locally on your device, you maintain complete control over your data at all times. You can delete individual scans, measurements, or client profiles directly within the app, or delete all data completely by uninstalling the application.</p>
-
-            <h2>4. Children's Privacy</h2>
-            <p>Scan3d applications are professional utility tools and do not knowingly collect, solicit, or store personal information from children under the age of 13.</p>
-
-            <h2>5. Your Privacy Rights</h2>
-            <p>Depending on your jurisdiction (such as GDPR in Europe or CCPA in California), you have rights regarding your personal information. Because Scan3d does not collect or transmit personal information to our servers, your personal data remains strictly under your direct custody on your device.</p>
-
-            <h2>6. Changes to This Privacy Policy</h2>
-            <p>We may periodically update this Privacy Policy. Any changes will be posted on this page with an updated "Last updated" date. We encourage you to review this page periodically.</p>
-
-            <h2>7. Contact Us</h2>
-            <p>If you have any questions or suggestions about our Privacy Policy or data protection practices, please contact us at:</p>
-            <p>
-                <strong>CraftApp Team</strong><br>
-                Email: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--accent);">smartgroup.tq.global@gmail.com</a><br>
-                Website: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--accent);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
-            </p>
-
+            <h2>3. Retention, Deletion &amp; Privacy Rights (GDPR / CCPA)</h2>
+            <p>You maintain complete ownership and control over all scans and quotations. Delete individual rooms, clear conversion caches in Settings, or uninstall the app to remove all local data permanently. Under GDPR and CCPA, because CraftApp stores no personal data on remote servers, you exercise all rights directly on your device.</p>
+            <h2>4. Children's Privacy &amp; Policy Updates</h2>
+            <p>Scan3d Room is a professional architectural and construction utility and does not knowingly collect data from children under 13. Updates will be posted on this page.</p>
+            <h2>5. Contact Us</h2>
+            <p><strong>CraftApp Team</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
             <footer>
                 <p>&copy; 2026 CraftApp. All rights reserved. &bull; <a href="scan3d.terms.html">Terms of Service</a></p>
             </footer>
         </div>
 
-        
-        <!-- SPANISH CONTENT -->
+        <!-- DE CONTENT -->
+        <div id="content-de" lang="de" style="display: none;">
+            <header class="header">
+                <h1>Datenschutzrichtlinie — Scan3d Room</h1>
+                <p class="subtitle">Gültig ab: 3. Dezember 2026 &bull; Zuletzt aktualisiert: 3. Dezember 2026</p>
+            </header>
+            <p>Bei <strong>CraftApp</strong> („wir“) hat der Schutz Ihrer Daten höchste Priorität. Diese Richtlinie erläutert, wie <strong>Scan3d: LiDAR Grundriss &amp; CAD</strong> (<em>Scan3d Room</em>) Raumdaten, Kamerabilder, Firmenprofile und Projektdateien auf Ihrem iPhone und iPad verarbeitet.</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>100% Lokale Verarbeitung</h3><p>Alle LiDAR-RoomPlan-Scans, Bodennetze und 2D/3D-CAD-Berechnungen erfolgen vollständig auf Ihrem Gerät.</p></div>
+                <div class="pillar-card"><h3>Kein Datenverkauf</h3><p>Wir verkaufen oder übermitteln niemals Grundrisse, Raumscans oder Kundenangebote an Dritte.</p></div>
+                <div class="pillar-card"><h3>Kein Konto erforderlich</h3><p>Scannen, berechnen und exportieren Sie A4-PDF-Angebote sofort ohne Registrierung.</p></div>
+            </div>
+            <h2>1. Zugriffe &amp; Verarbeitete Daten</h2>
+            <ul>
+                <li><strong>Kamera &amp; LiDAR-Sensor (ARKit / RoomPlan):</strong> Dient ausschließlich der lokalen Erkennung von Wänden, Türen, Fenstern und Flächen. Videostreams werden weder aufgezeichnet noch hochgeladen.</li>
+                <li><strong>Fotomediathek (Optional):</strong> Nur genutzt, wenn Sie ein Firmenlogo für Ihre A4-PDF-Angebote auswählen.</li>
+                <li><strong>Lokale Projektspeicherung:</strong> Alle 3D-Modelle (<code>.USDZ</code>, <code>.OBJ</code>), CAD-Pläne (<code>.SVG</code>, <code>.DXF</code>) und modularen Angebote verbleiben in der sicheren iOS-Sandbox Ihres Geräts.</li>
+            </ul>
+            <h2>2. In-App-Käufe &amp; Absturzberichte</h2>
+            <p>Alle Abonnements (inkl. 3-tägiger kostenloser Testphase beim Jahresabo) werden direkt über <strong>Apple StoreKit 2</strong> abgerechnet. CraftApp erhält keinen Zugriff auf Zahlungsdaten. Optionale anonyme Absturzberichte enthalten keinerlei Raumdaten.</p>
+            <h2>3. Speicherung, Löschung &amp; DSGVO-Rechte</h2>
+            <p>Sie behalten jederzeit die volle Kontrolle und können Projekte einzeln in der App löschen oder die App deinstallieren. Da keine Daten auf externe Server übertragen werden, üben Sie Ihre DSGVO-/CCPA-Rechte direkt lokal aus. Die App richtet sich nicht an Kinder unter 13 Jahren.</p>
+            <h2>4. Kontakt</h2>
+            <p><strong>CraftApp Team</strong><br>E-Mail: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 CraftApp. Alle Rechte vorbehalten. &bull; <a href="scan3d.terms.html">Nutzungsbedingungen</a></p>
+            </footer>
+        </div>
+
+        <!-- JA CONTENT -->
+        <div id="content-ja" lang="ja" style="display: none;">
+            <header class="header">
+                <h1>プライバシーポリシー — Scan3d Room</h1>
+                <p class="subtitle">発効日: 2026年12月3日 &bull; 最終更新日: 2026年12月3日</p>
+            </header>
+            <p><strong>CraftApp</strong>（以下「当社」）は、お客様のプライバシー保護に最大限配慮しています。本ポリシーは、<strong>Scan3d: LiDAR間取り図・3D測量</strong>（<em>Scan3d Room</em>）がiPhoneおよびiPad上で空間スキャンデータやプロジェクト情報をどのように取り扱うかを説明します。</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>100%端末内処理</h3><p>LiDAR RoomPlanスキャン・床面計測・2D/3D CAD演算はすべてお客様の端末内のみで完結します。</p></div>
+                <div class="pillar-card"><h3>データ販売・外部送信なし</h3><p>間取り図・部屋スキャン・見積書データを第三者や外部サーバーへ送信・販売することは一切ありません。</p></div>
+                <div class="pillar-card"><h3>アカウント登録不要</h3><p>サインアップ不要で、今すぐスキャン・見積作成・PDF/CAD出力をご利用いただけます。</p></div>
+            </div>
+            <h2>1. アクセスおよび処理する情報</h2>
+            <ul>
+                <li><strong>カメラおよびLiDARセンサー（ARKit / RoomPlan）：</strong>壁・ドア・窓・床面の実寸計測のため端末内メモリでのみ使用します。映像ストリームの録画・外部送信は行いません。</li>
+                <li><strong>写真ライブラリ（任意）：</strong>A4 PDF見積書に掲載する会社ロゴ画像を選択される場合のみ、Appleのシステムピッカー経由で選択画像のみにアクセスします。</li>
+                <li><strong>ローカル保存データ：</strong>3Dデータ（<code>.USDZ</code>、<code>.OBJ</code>）、2D図面（<code>.SVG</code>、<code>.DXF</code>）、見積書および自社プロフィールはすべて端末の暗号化サンドボックス内に保存されます。</li>
+            </ul>
+            <h2>2. アプリ内課金（Apple StoreKit 2）</h2>
+            <p>サブスクリプション（年額プランの3日間無料トライアルを含む）および決済処理はすべてApple Inc.が直接管理します。当社がクレジットカード情報やApple ID認証情報を取得・保存することはありません。</p>
+            <h2>3. データ管理・削除およびお客様の権利</h2>
+            <p>すべてのスキャンや見積データはお客様ご自身の端末に保存されており、アプリ内からいつでも個別削除またはアンインストールによる完全削除が可能です。本アプリは13歳未満のお子様を対象としていません。</p>
+            <h2>4. お問い合わせ</h2>
+            <p><strong>CraftApp チーム</strong><br>メール: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>ウェブサイト: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 CraftApp. All rights reserved. &bull; <a href="scan3d.terms.html">利用規約</a></p>
+            </footer>
+        </div>
+
+        <!-- FR CONTENT -->
+        <div id="content-fr" lang="fr" style="display: none;">
+            <header class="header">
+                <h1>Politique de Confidentialité — Scan3d Room</h1>
+                <p class="subtitle">Date d'effet : 3 décembre 2026 &bull; Dernière mise à jour : 3 décembre 2026</p>
+            </header>
+            <p>Chez <strong>CraftApp</strong> (« nous »), la protection de votre vie privée est primordiale. Cette politique explique comment <strong>Scan3d: Plan LiDAR 3D &amp; Devis</strong> (<em>Scan3d Room</em>) traite vos scans spatiaux, flux caméra et devis sur iPhone et iPad.</p>
+            <div class="privacy-pillar">
+                <div class="pillar-card"><h3>Traitement 100% Local</h3><p>Tous les scans LiDAR RoomPlan, métrés de sol et calculs CAD 2D/3D s'exécutent localement sur votre appareil.</p></div>
+                <div class="pillar-card"><h3>Zéro Revente de Données</h3><p>Nous ne vendons, ne louons et ne transmettons jamais vos plans ou devis clients à des tiers.</p></div>
+                <div class="pillar-card"><h3>Sans Compte Requis</h3><p>Scannez, chiffrez vos travaux et exportez vos PDF A4 immédiatement sans créer de compte.</p></div>
+            </div>
+            <h2>1. Données Traitées &amp; Autorisations</h2>
+            <ul>
+                <li><strong>Caméra &amp; Capteur LiDAR (ARKit / RoomPlan) :</strong> Utilisés uniquement en mémoire locale pour détecter murs, portes, fenêtres et surfaces. Aucun flux vidéo n'est enregistré ni transféré.</li>
+                <li><strong>Photothèque (Optionnel) :</strong> Utilisée uniquement lorsque vous sélectionnez un logo d'entreprise pour vos devis PDF A4.</li>
+                <li><strong>Stockage Local :</strong> Vos modèles 3D (<code>.USDZ</code>, <code>.OBJ</code>), plans (<code>.SVG</code>, <code>.DXF</code>) et devis modulaires restent exclusivement dans le bac à sable sécurisé de votre appareil (et votre sauvegarde iCloud privée si activée).</li>
+            </ul>
+            <h2>2. Achats Intégrés (Apple StoreKit 2)</h2>
+            <p>Les abonnements (y compris l'essai gratuit de 3 jours sur l'abonnement annuel) et paiements sont traités directement par Apple Inc. CraftApp n'accède jamais à vos données bancaires ou Apple ID.</p>
+            <h2>3. Conservation, Suppression &amp; Droits RGPD / CCPA</h2>
+            <p>Vous gardez le contrôle total : supprimez vos projets dans l'application, videz le cache dans Réglages ou désinstallez l'application à tout moment. L'application ne collecte aucune donnée d'enfants de moins de 13 ans.</p>
+            <h2>4. Contact</h2>
+            <p><strong>Équipe CraftApp</strong><br>E-mail : <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Site web : <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
+            <footer>
+                <p>&copy; 2026 CraftApp. Tous droits réservés. &bull; <a href="scan3d.terms.html">Conditions d'Utilisation</a></p>
+            </footer>
+        </div>
+
+        <!-- ES CONTENT -->
         <div id="content-es" lang="es" style="display: none;">
             <header class="header">
-                <h1>Política de Privacidad</h1>
-                <p class="subtitle">Fecha de entrada en vigor: 28 de noviembre de 2026 &bull; Última actualización: 30 de noviembre de 2026</p>
+                <h1>Política de Privacidad — Scan3d Room</h1>
+                <p class="subtitle">Fecha de entrada en vigor: 3 de diciembre de 2026 &bull; Última actualización: 3 de diciembre de 2026</p>
             </header>
-
-            <section>
-                <p>En <strong>CraftApp</strong> ("nosotros", "nuestro" o "nos"), nos comprometemos a proteger su privacidad. Esta Política de Privacidad explica cómo nuestras aplicaciones (<strong>Scan3d: LiDAR Floor Plan & CAD</strong> y <strong>Scan3d - Body Measure & Sizing</strong>) tratan la información cuando utiliza nuestro software.</p>
-            </section>
-
+            <p>En <strong>CraftApp</strong> ("nosotros"), nos comprometemos a proteger su privacidad. Esta política explica cómo <strong>Scan3d: Planos LiDAR y CAD</strong> (<em>Scan3d Room</em>) trata datos espaciales, cámara, perfiles de empresa y presupuestos en su iPhone e iPad.</p>
             <div class="privacy-pillar">
-                <div class="pillar-card">
-                    <h3>Procesamiento 100% en el Dispositivo</h3>
-                    <p>Todos los flujos de cámara, nubes de puntos LiDAR y análisis de mallas 3D se procesan localmente en el hardware de su dispositivo.</p>
-                </div>
-                <div class="pillar-card">
-                    <h3>Sin Venta de Datos Biométricos</h3>
-                    <p>No vendemos, alquilamos ni comercializamos medidas corporales ni escaneos espaciales con ningún tercero ni anunciante.</p>
-                </div>
-                <div class="pillar-card">
-                    <h3>Control Total del Usuario</h3>
-                    <p>Todos los modelos USDZ, planos CAD DXF y archivos de proyectos se almacenan en su almacenamiento local y en su iCloud privado.</p>
-                </div>
+                <div class="pillar-card"><h3>Procesamiento 100% Local</h3><p>Todos los escaneos LiDAR RoomPlan, suelos y cálculos CAD 2D/3D se ejecutan en su propio dispositivo.</p></div>
+                <div class="pillar-card"><h3>Cero Venta de Datos</h3><p>Nunca vendemos, alquilamos ni enviamos sus planos o presupuestos de obra a terceros.</p></div>
+                <div class="pillar-card"><h3>Sin Cuenta Obligatoria</h3><p>Escanea estancias, calcula materiales y exporta PDF A4 al instante sin registrarte.</p></div>
             </div>
-
-            <div class="highlight-box">
-                <strong>Garantía Fundamental:</strong> Nuestras aplicaciones están diseñadas bajo el principio de <em>Privacidad por Diseño</em>. No requerimos registro de cuenta obligatorio, y sus modelos 3D y medidas nunca salen de su dispositivo sin su consentimiento explícito de exportación.
-            </div>
-
             <h2>1. Información que Procesamos</h2>
-            <p>Dependiendo de la aplicación que utilice, se procesan los siguientes datos:</p>
             <ul>
-                <li><strong>Scan3d Room (Medición de Espacios y Arquitectura):</strong> Dimensiones de habitaciones, nubes de puntos de sensores LiDAR, posiciones de muros, puertas, ventanas, cajas de azulejos y cálculos de superficies de pintura. Todos los archivos de proyectos y presupuestos se guardan localmente en su dispositivo.</li>
-                <li><strong>Scan3d Tailor (Medidas Corporales y Sastrería):</strong> Medidas antropométricas (pecho, cintura, cadera, entrepierna, hombros, etc.) obtenidas mediante visión por ordenador en el dispositivo. No almacenamos fotografías faciales ni datos de reconocimiento biométrico en servidores externos.</li>
+                <li><strong>Cámara y Sensor LiDAR (ARKit / RoomPlan):</strong> Utilizados exclusivamente en memoria local para detectar muros, puertas, ventanas y áreas reales. Nunca grabamos ni subimos vídeo en bruto.</li>
+                <li><strong>Fototeca (Opcional):</strong> Utilizada solo cuando selecciona el logotipo de su empresa para imprimir en presupuestos PDF A4.</li>
+                <li><strong>Almacenamiento Local:</strong> Sus modelos 3D (<code>.USDZ</code>, <code>.OBJ</code>), planos (<code>.SVG</code>, <code>.DXF</code>) y presupuestos BOM permanecen dentro del contenedor seguro (Sandbox) de su dispositivo.</li>
             </ul>
-
-            <h2>2. Permisos del Dispositivo</h2>
-            <p>Para funcionar correctamente, la aplicación puede solicitar los siguientes permisos de iOS:</p>
-            <ul>
-                <li><strong>Cámara:</strong> Necesaria para el escaneo ARKit, RoomPlan y la captura de mallas 3D en tiempo real.</li>
-                <li><strong>Sensor LiDAR:</strong> Utilizado exclusivamente para el cálculo milimétrico de distancias, alturas de muros y profundidades espaciales.</li>
-                <li><strong>Fototeca (Opcional):</strong> Utilizada únicamente cuando decide importar un plano existente o seleccionar el logotipo de su empresa para imprimirlo en presupuestos PDF.</li>
-            </ul>
-
-            <h2>3. Almacenamiento y Seguridad de Datos</h2>
-            <p>Todos los proyectos, planos 2D, modelos 3D (USDZ, OBJ, DXF) y perfiles se guardan dentro del contenedor seguro de la aplicación (Sandbox de iOS). Si tiene activada la copia de seguridad de iCloud, sus datos están protegidos por el cifrado de Apple de extremo a extremo.</p>
-
-            <h2>4. Compras Dentro de la App y Suscripciones (StoreKit)</h2>
-            <p>Las compras de suscripciones (Scan3d Pro) son gestionadas de forma segura y directa por Apple a través de StoreKit. CraftApp no recopila ni tiene acceso a sus datos de tarjeta de crédito, cuentas bancarias personales ni información de facturación de Apple ID.</p>
-
-            <h2>5. Derechos del Usuario (RGPD / CCPA)</h2>
-            <p>De acuerdo con el Reglamento General de Protección de Datos (RGPD) de la Unión Europea y la Ley de Privacidad del Consumidor de California (CCPA), usted tiene pleno derecho a acceder, exportar o eliminar sus datos en cualquier momento eliminando los proyectos o desinstalando la aplicación.</p>
-
-            <h2>6. Cambios en la Política de Privacidad</h2>
-            <p>Podemos actualizar esta política periódicamente para reflejar mejoras técnicas. Cualquier modificación será publicada en esta misma página con la fecha de revisión correspondiente.</p>
-
-            <h2>7. Contacto y Asistencia</h2>
-            <p>Si tiene cualquier duda sobre nuestra política de privacidad, puede ponerse en contacto con nuestro equipo:</p>
-            <p>
-                <strong>Equipo CraftApp</strong><br>
-                Correo electrónico: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--accent);">smartgroup.tq.global@gmail.com</a><br>
-                Sitio web: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--accent);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
-            </p>
-
+            <h2>2. Compras y Suscripciones (Apple StoreKit 2)</h2>
+            <p>Las suscripciones (incluida la prueba gratuita de 3 días en el plan anual) son gestionadas directamente por Apple Inc. CraftApp nunca recopila datos de tarjetas ni credenciales de Apple ID.</p>
+            <h2>3. Retención, Eliminación y Derechos (RGPD / CCPA)</h2>
+            <p>Usted tiene control absoluto para eliminar proyectos en la app o desinstalarla en cualquier momento. Scan3d Room no recopila conscientemente datos de menores de 13 años.</p>
+            <h2>4. Contacto</h2>
+            <p><strong>Equipo CraftApp</strong><br>Correo electrónico: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Sitio web: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
             <footer>
                 <p>&copy; 2026 CraftApp. Todos los derechos reservados. &bull; <a href="scan3d.terms.html">Términos de Servicio</a></p>
             </footer>
         </div>
 
-        <!-- VIETNAMESE CONTENT -->
-        <div id="content-vi" lang="vi">
+        <!-- VI CONTENT -->
+        <div id="content-vi" lang="vi" style="display: none;">
             <header class="header">
-                <h1>Chính Sách Bảo Mật</h1>
-                <p class="subtitle">Ngày hiệu lực: 28 tháng 11, 2026 &bull; Cập nhật lần cuối: 28 tháng 11, 2026</p>
+                <h1>Chính Sách Bảo Mật — Scan3d Room</h1>
+                <p class="subtitle">Ngày hiệu lực: 03 tháng 12, 2026 &bull; Cập nhật lần cuối: 03 tháng 12, 2026</p>
             </header>
-
-            <section>
-                <p>Tại <strong>CraftApp</strong> ("chúng tôi"), chúng tôi tôn trọng và cam kết bảo vệ quyền riêng tư cá nhân của bạn. Chính Sách Bảo Mật này giải thích cách các ứng dụng của chúng tôi (<strong>Scan3d: LiDAR Room Plan & CAD</strong> và <strong>Scan3d - Body Measure & Sizing</strong>) xử lý dữ liệu khi bạn sử dụng phần mềm.</p>
-            </section>
-
+            <p>Tại <strong>CraftApp</strong> ("chúng tôi"), quyền riêng tư của bạn luôn được đặt lên hàng đầu. Chính sách này giải thích cách <strong>Scan3d: Đo Nhà &amp; Mặt Bằng 3D</strong> (<em>Scan3d Room</em>) xử lý dữ liệu LiDAR, camera, hồ sơ nhà thầu và file dự án trên iPhone &amp; iPad.</p>
             <div class="privacy-pillar">
-                <div class="pillar-card">
-                    <h3>Xử Lý 100% Trên Thiết Bị</h3>
-                    <p>Toàn bộ luồng camera, dữ liệu cảm biến LiDAR và thuật toán phân tích 3D mesh được thực thi cục bộ trên phần cứng máy của bạn.</p>
-                </div>
-                <div class="pillar-card">
-                    <h3>Không Bán Dữ Liệu Sinh Trắc Học</h3>
-                    <p>Chúng tôi tuyệt đối không bán, cho thuê hoặc chia sẻ dữ liệu số đo cơ thể hoặc dữ liệu quét không gian cho bất kỳ bên thứ ba hay nhà quảng cáo nào.</p>
-                </div>
-                <div class="pillar-card">
-                    <h3>Không Cần Tạo Tài Khoản</h3>
-                    <p>Bạn có thể quét không gian, lấy số đo may và xuất tệp tin ngay lập tức mà không cần đăng ký tài khoản hay cung cấp email.</p>
-                </div>
+                <div class="pillar-card"><h3>Xử Lý 100% Trên Máy</h3><p>Toàn bộ quá trình quét LiDAR RoomPlan, đo sàn và dựng bản vẽ CAD 2D/3D diễn ra cục bộ trên thiết bị.</p></div>
+                <div class="pillar-card"><h3>Không Bán Dữ Liệu</h3><p>Chúng tôi tuyệt đối không bán, cho thuê hay tải bản vẽ mặt bằng và báo giá của bạn lên máy chủ ngoài.</p></div>
+                <div class="pillar-card"><h3>Không Cần Tài Khoản</h3><p>Quét phòng, bóc tách vật tư BOM và xuất báo giá A4 PDF ngay lập tức mà không cần đăng ký.</p></div>
             </div>
-
-            <h2>1. Dữ Liệu Chúng Tôi Truy Cập & Xử Lý</h2>
-            
-            <p><strong>A. Dữ Liệu Cảm Biến Camera và LiDAR</strong></p>
-            <p>Khi được bạn cấp quyền truy cập, ứng dụng sử dụng camera và cảm biến chiều sâu LiDAR (thông qua nền tảng Apple ARKit và RoomPlan):</p>
+            <h2>1. Dữ Liệu Truy Cập &amp; Xử Lý</h2>
             <ul>
-                <li><strong>Scan3d Room:</strong> Sử dụng cảm biến LiDAR để nhận diện các cạnh tường, cửa đi, cửa sổ và tính diện tích mặt sàn/mặt tường. Quá trình tính toán diễn ra tức thời trong bộ nhớ RAM và không ghi lại luồng video.</li>
-                <li><strong>Scan3d Tailor:</strong> Trích xuất đường bao hình thể và các vòng chu vi mặt cắt 3D để ước tính số đo may mặc. Luồng hình ảnh chỉ được phân tích tại thời điểm thực tế và <strong>không bao giờ</strong> được tải lên máy chủ ngoài.</li>
+                <li><strong>Camera &amp; Cảm biến LiDAR (ARKit / RoomPlan):</strong> Chỉ dùng trong bộ nhớ cục bộ để nhận diện tường, cửa, mặt sàn và kích thước thực; không ghi lại hay truyền video ra ngoài.</li>
+                <li><strong>Thư viện Ảnh (Tùy chọn):</strong> Chỉ dùng khi bạn tự chọn ảnh logo công ty in lên trang bìa báo giá PDF A4.</li>
+                <li><strong>Lưu trữ cục bộ:</strong> Toàn bộ file 3D (<code>.USDZ</code>, <code>.OBJ</code>), bản vẽ 2D (<code>.SVG</code>, <code>.DXF</code>) và dự toán BOM nằm riêng trong vùng nhớ bảo mật Sandbox trên máy bạn.</li>
             </ul>
-
-            <p><strong>B. Lưu Trữ Dữ Liệu Dự Án</strong></p>
-            <p>Mọi dự án quét phòng, hồ sơ khách hàng may đo và tệp xuất kỹ thuật (.SVG, .DXF, .USDZ, .OBJ) đều được lưu trữ hoàn toàn trong vùng bộ nhớ cục bộ (sandbox) của thiết bị hoặc tài khoản iCloud Drive cá nhân của bạn (nếu bạn bật đồng bộ iCloud).</p>
-
-            <h2>2. Dịch Vụ Bên Thứ Ba & Thanh Toán In-App Purchase</h2>
-            <ul>
-                <li><strong>Apple StoreKit:</strong> Mọi giao dịch đăng ký gói thuê bao và thanh toán được thực hiện trực tiếp bởi Apple Inc. Chúng tôi không thu thập hoặc lưu trữ thông tin thẻ tín dụng hay thông tin thanh toán của bạn.</li>
-                <li><strong>Chẩn Đoán Sự Cố & Phân Tích:</strong> Chúng tôi có thể nhận các báo cáo ẩn danh về lỗi sập ứng dụng (crash logs) do Apple tổng hợp nếu bạn đồng ý chia sẻ với nhà phát triển trong Cài Đặt của iOS. Các báo cáo này hoàn toàn không chứa dữ liệu quét không gian hay hình thể.</li>
-            </ul>
-
-            <h2>3. Quyền Lưu Trữ & Xóa Dữ Liệu</h2>
-            <p>Do toàn bộ dữ liệu quét và hồ sơ lưu trên chính thiết bị của bạn, bạn nắm quyền kiểm soát tuyệt đối 100%. Bạn có thể xóa từng bản quét, từng hồ sơ khách hàng ngay trong app, hoặc xóa toàn bộ dữ liệu bằng cách gỡ cài đặt ứng dụng.</p>
-
-            <h2>4. Quyền Riêng Tư Của Trẻ Em</h2>
-            <p>Scan3d là bộ công cụ kỹ thuật và thời trang chuyên nghiệp, không chủ định thu thập hay lưu trữ thông tin cá nhân của trẻ em dưới 13 tuổi.</p>
-
-            <h2>5. Quyền Lợi Bảo Mật Của Bạn</h2>
-            <p>Theo các quy định pháp luật quốc tế về quyền riêng tư (như GDPR tại Châu Âu hoặc CCPA tại California), bạn có toàn quyền đối với dữ liệu của mình. Vì ứng dụng không truyền dữ liệu về máy chủ từ xa, bạn là người duy nhất sở hữu và lưu trữ dữ liệu cá nhân của mình.</p>
-
-            <h2>6. Thay Đổi Chính Sách Bảo Mật</h2>
-            <p>Chúng tôi có thể cập nhật chính sách này theo thời gian để phản ánh các cải tiến tính năng. Các thay đổi sẽ được cập nhật trực tiếp tại trang web này cùng với ngày cập nhật mới nhất.</p>
-
-            <h2>7. Thông Tin Liên Hệ</h2>
-            <p>Nếu bạn có bất kỳ câu hỏi nào về Chính Sách Bảo Mật này, vui lòng liên hệ:</p>
-            <p>
-                <strong>Đội ngũ CraftApp</strong><br>
-                Email: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--accent);">smartgroup.tq.global@gmail.com</a><br>
-                Website: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--accent);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
-            </p>
-
+            <h2>2. Thanh Toán In-App Purchase (Apple StoreKit 2)</h2>
+            <p>Mọi gói đăng ký (bao gồm dùng thử 3 ngày miễn phí cho gói Năm) và thanh toán được Apple Inc. xử lý trực tiếp. CraftApp không thu thập thông tin thẻ hay Apple ID của bạn.</p>
+            <h2>3. Lưu Trữ, Xóa Dữ Liệu &amp; Quyền Người Dùng</h2>
+            <p>Bạn toàn quyền xóa từng phòng, xóa bộ nhớ đệm trong Cài đặt hoặc gỡ ứng dụng để xóa sạch dữ liệu bất cứ lúc nào. Ứng dụng không chủ định thu thập dữ liệu của trẻ em dưới 13 tuổi.</p>
+            <h2>4. Thông Tin Liên Hệ</h2>
+            <p><strong>Đội ngũ CraftApp</strong><br>Email: <a class="link" href="mailto:smartgroup.tq.global@gmail.com">smartgroup.tq.global@gmail.com</a><br>Website: <a class="link" href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a></p>
             <footer>
                 <p>&copy; 2026 CraftApp. Đã đăng ký bản quyền. &bull; <a href="scan3d.terms.html">Điều Khoản Dịch Vụ</a></p>
             </footer>
         </div>
     </div>
 
-        <script>
-        function setLanguage(lang) {
-            const isVi = lang === 'vi';
-            const isEs = lang === 'es';
-            const isEn = lang === 'en';
-            
-            document.getElementById('content-en').style.display = isEn ? 'block' : 'none';
-            document.getElementById('content-es').style.display = isEs ? 'block' : 'none';
-            document.getElementById('content-vi').style.display = isVi ? 'block' : 'none';
-            
-            document.getElementById('btn-en').classList.toggle('active', isEn);
-            document.getElementById('btn-es').classList.toggle('active', isEs);
-            document.getElementById('btn-vi').classList.toggle('active', isVi);
+    <script>
+        const SUPPORTED = ['en', 'de', 'ja', 'fr', 'es', 'vi'];
+        const TITLES = {'en': 'Privacy Policy - Scan3d Room', 'de': 'Datenschutzrichtlinie - Scan3d Room', 'ja': 'プライバシーポリシー - Scan3d Room', 'fr': 'Politique de Confidentialité - Scan3d Room', 'es': 'Política de Privacidad - Scan3d Room', 'vi': 'Chính Sách Bảo Mật - Scan3d Room'};
+        const BADGES = {'en': 'Privacy First', 'de': 'Datenschutz Zuerst', 'ja': 'プライバシー優先', 'fr': 'Confidentialité', 'es': 'Privacidad Primero', 'vi': 'Ưu Tiên Bảo Mật'};
 
-            if (isEs) {
-                document.getElementById('privacy-badge').innerText = 'Privacidad Primero';
-                document.title = 'Política de Privacidad - Scan3d Suite';
-            } else if (isVi) {
-                document.getElementById('privacy-badge').innerText = 'Ưu tiên bảo mật';
-                document.title = 'Chính Sách Bảo Mật - Scan3d Suite';
-            } else {
-                document.getElementById('privacy-badge').innerText = 'Privacy First';
-                document.title = 'Privacy Policy - Scan3d Suite';
-            }
-            
-            localStorage.setItem('scan3d_lang', lang);
+        function setLanguage(lang) {
+            const code = SUPPORTED.includes(lang) ? lang : 'en';
+            SUPPORTED.forEach(c => {
+                const el = document.getElementById('content-' + c);
+                const btn = document.getElementById('btn-' + c);
+                if (el) el.style.display = (c === code) ? 'block' : 'none';
+                if (btn) btn.classList.toggle('active', c === code);
+            });
+            document.getElementById('page-badge').innerText = BADGES[code] || BADGES['en'];
+            document.title = TITLES[code] || TITLES['en'];
+            document.documentElement.lang = code;
+            try { localStorage.setItem('scan3d_room_lang', code); } catch (e) {}
         }
 
-        // Auto-detect browser language or load saved preference
         (function() {
-            const saved = localStorage.getItem('scan3d_lang');
-            if (saved) {
-                setLanguage(saved);
-            } else {
-                const userLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
-                if (userLang.startsWith('vi')) {
-                    setLanguage('vi');
-                } else if (userLang.startsWith('es')) {
-                    setLanguage('es');
-                } else {
-                    setLanguage('en');
-                }
+            const params = new URLSearchParams(window.location.search);
+            const q = (params.get('lang') || '').toLowerCase().slice(0, 2);
+            if (SUPPORTED.includes(q)) {
+                setLanguage(q);
+                return;
             }
+            try {
+                const saved = localStorage.getItem('scan3d_room_lang');
+                if (saved && SUPPORTED.includes(saved)) {
+                    setLanguage(saved);
+                    return;
+                }
+            } catch (e) {}
+            const nav = (navigator.language || navigator.userLanguage || 'en').toLowerCase().slice(0, 2);
+            setLanguage(SUPPORTED.includes(nav) ? nav : 'en');
         })();
     </script>
 </body>
