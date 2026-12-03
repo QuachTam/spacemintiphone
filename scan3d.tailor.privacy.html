@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Scan3d Tailor</title>
+    <style>
+        :root {
+            --primary: #34C759;
+            --accent: #0A84FF;
+            --bg-color: #0d1117;
+            --surface: #161b22;
+            --border: #30363d;
+            --text-main: #e6edf3;
+            --text-muted: #8b949e;
+            --btn-bg: #21262d;
+            --btn-hover: #30363d;
+        }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --primary: #28a745;
+                --accent: #0066CC;
+                --bg-color: #f6f8fa;
+                --surface: #ffffff;
+                --border: #d0d7de;
+                --text-main: #1f2328;
+                --text-muted: #656d76;
+                --btn-bg: #eaeef2;
+                --btn-hover: #d0d7de;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 48px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+            position: relative;
+        }
+
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 24px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(52, 199, 89, 0.15);
+            color: var(--primary);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .lang-switch {
+            display: inline-flex;
+            background: var(--btn-bg);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 3px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 4px 14px;
+            border-radius: 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: #ffffff;
+            box-shadow: 0 2px 6px rgba(52, 199, 89, 0.3);
+        }
+
+        .lang-btn:hover:not(.active) {
+            color: var(--text-main);
+        }
+
+        .header {
+            margin-bottom: 32px;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 24px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.5px;
+        }
+
+        .subtitle {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        h2 {
+            font-size: 1.35rem;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: var(--text-main);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 6px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-main);
+        }
+
+        ul {
+            margin: 12px 0 16px 24px;
+            color: var(--text-main);
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .privacy-pillar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin: 24px 0;
+        }
+
+        .pillar-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .pillar-card h3 {
+            font-size: 1.05rem;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+
+        .pillar-card p {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin: 0;
+        }
+
+        .highlight-box {
+            background: rgba(52, 199, 89, 0.08);
+            border-left: 4px solid var(--primary);
+            padding: 16px 20px;
+            border-radius: 6px;
+            margin: 20px 0;
+            font-size: 0.95rem;
+        }
+
+        footer {
+            margin-top: 48px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        [lang="vi"], [lang="es"] {
+            display: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 28px 20px;
+            }
+            h1 {
+                font-size: 1.75rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="top-bar">
+            <span class="badge" id="privacy-badge">Privacy First</span>
+            <div class="lang-switch">
+                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">English</button>
+                <button class="lang-btn" id="btn-es" onclick="setLanguage('es')">Español</button>
+                <button class="lang-btn" id="btn-vi" onclick="setLanguage('vi')">Tiếng Việt</button>
+            </div>
+        </div>
+
+        <!-- ENGLISH CONTENT -->
+        <div id="content-en" lang="en">
+            <header class="header">
+                <h1>Privacy Policy — Scan3d Tailor</h1>
+                <p class="subtitle">Effective Date: December 3, 2026 &bull; Last updated: December 3, 2026</p>
+            </header>
+
+            <section>
+                <p>At <strong>CraftApp</strong> ("we", "our", or "us"), we are deeply committed to protecting your personal privacy and body-measurement data. This Privacy Policy explains how <strong>Scan3d - Body Measure &amp; Sizing</strong> (<em>Scan3d Tailor</em>) handles camera feeds, photos, LiDAR depth data, and tailoring records on your iPhone and iPad.</p>
+            </section>
+
+            <div class="privacy-pillar">
+                <div class="pillar-card">
+                    <h3>100% On-Device AI</h3>
+                    <p>AI 2-Photo body reconstruction, Apple Vision silhouettes, and LiDAR depth meshes run strictly on your device's Neural Engine.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>Zero Cloud Uploads</h3>
+                    <p>Client body photos, silhouettes, and 3D avatars are never transmitted to CraftApp servers, third parties, or ad networks.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>No Account Required</h3>
+                    <p>Scan, measure 17+ tailoring rings, and export files immediately without creating an account or submitting personal identifiers.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <strong>Biometric &amp; Body Photo Guarantee:</strong> Scan3d Tailor does <strong>not</strong> perform facial recognition, identity verification, or biometric tracking. Body photos selected or captured for 2-Photo 3D reconstruction are processed transiently in device memory to extract silhouette geometry and skeletal proportions for garment sizing only.
+            </div>
+
+            <h2>1. Information We Access &amp; Process</h2>
+
+            <p><strong>A. Camera &amp; AI 2-Photo Body Reconstruction (All iPhones &amp; iPads)</strong></p>
+            <p>With your explicit permission, Scan3d Tailor accesses the camera to capture a Front (A-Pose) photo and a 90° Side Profile photo. Apple Vision (<code>VNGeneratePersonSegmentationRequest</code> and <code>VNDetectHumanBodyPoseRequest</code>) runs locally on your device to isolate body contours, locate joint proportions, and generate a 1:1 metric 3D body mesh (<code>.USDZ</code>). Raw photos are never uploaded off your device.</p>
+
+            <p><strong>B. Photos Library Access (Optional — Remote Client Photos)</strong></p>
+            <p>When you choose to import 2 standing photos from your Photos Library (using Apple's privacy-preserving system <code>PhotosPicker</code>), the app only accesses the exact photos you explicitly select. Scan3d Tailor cannot browse or read the rest of your photo library.</p>
+
+            <p><strong>C. LiDAR Depth Sensor &amp; ARKit Person Segmentation (Pro Devices)</strong></p>
+            <p>On LiDAR-equipped iPhone Pro and iPad Pro devices, LiDAR Body Quick Scan and 360° Object Capture process depth maps and person-segmentation masks strictly in real-time local RAM to remove backgrounds and reconstruct 3D tailoring meshes. Raw camera video streams are never recorded or transmitted.</p>
+
+            <p><strong>D. Local Client Profiles &amp; 3D Models</strong></p>
+            <p>All saved 3D body meshes (<code>.USDZ</code>, <code>.OBJ</code>, <code>.STL</code>, <code>.PLY</code>), anthropometric measurements (chest, waist, hip, shoulder, sleeve, inseam, etc.), and tailoring notes are stored exclusively inside your device's encrypted local app sandbox (and your private iCloud backup if enabled in iOS Settings). Files leave your device only when you explicitly share or export them.</p>
+
+            <h2>2. Third-Party Services &amp; In-App Purchases</h2>
+            <ul>
+                <li><strong>Apple StoreKit 2:</strong> All Pro subscriptions (Monthly, Yearly, Lifetime), payments, and receipt validations are processed directly by Apple Inc. CraftApp never sees or stores your credit card, billing address, or Apple ID credentials.</li>
+                <li><strong>Crash Diagnostics (Opt-In):</strong> If you have enabled "Share with App Developers" in iOS Privacy Settings, we may receive anonymized crash logs from Apple App Store Connect to improve stability. These logs never contain photos, body scans, or client measurements.</li>
+            </ul>
+
+            <h2>3. Data Retention &amp; Deletion</h2>
+            <p>Because all scans, measurements, and client records reside solely on your device, you remain in complete control at all times. You may delete individual 3D body scans inside the app at any moment, clear temporary conversion caches in Settings, or remove all data permanently by uninstalling Scan3d Tailor.</p>
+
+            <h2>4. Consent When Scanning Others</h2>
+            <p>If you are a tailor, designer, or atelier operator scanning clients or importing photos sent by clients, you are solely responsible for obtaining their informed consent and safeguarding any exported measurement cards or 3D files in accordance with local privacy laws.</p>
+
+            <h2>5. Children's Privacy</h2>
+            <p>Scan3d Tailor is a professional apparel and tailoring utility and does not knowingly collect, solicit, or store personal information from children under the age of 13.</p>
+
+            <h2>6. Your Privacy Rights (GDPR / CCPA)</h2>
+            <p>Under GDPR, CCPA, and similar international regulations, you have the right to access, export, and delete your personal data. Because CraftApp does not collect or store your personal or body-scan data on remote servers, you can exercise all of these rights directly on your device at any time.</p>
+
+            <h2>7. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy from time to time to reflect new features or legal requirements. Updates will be published on this page with a revised "Last updated" date.</p>
+
+            <h2>8. Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy or how Scan3d Tailor protects your data, please contact us:</p>
+            <p>
+                <strong>CraftApp Team</strong><br>
+                Email: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--accent);">smartgroup.tq.global@gmail.com</a><br>
+                Website: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--accent);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
+            </p>
+
+            <footer>
+                <p>&copy; 2026 CraftApp. All rights reserved. &bull; <a href="scan3d.tailor.terms.html">Terms of Service</a></p>
+            </footer>
+        </div>
+
+        <!-- SPANISH CONTENT -->
+        <div id="content-es" lang="es">
+            <header class="header">
+                <h1>Política de Privacidad — Scan3d Tailor</h1>
+                <p class="subtitle">Fecha de entrada en vigor: 3 de diciembre de 2026 &bull; Última actualización: 3 de diciembre de 2026</p>
+            </header>
+
+            <section>
+                <p>En <strong>CraftApp</strong> ("nosotros", "nuestro" o "nos"), nos comprometemos firmemente a proteger su privacidad y sus datos corporales. Esta Política de Privacidad explica cómo <strong>Scan3d - Body Measure &amp; Sizing</strong> (<em>Scan3d Tailor</em>) procesa imágenes de cámara, fotografías, datos de profundidad LiDAR y medidas de sastrería en su iPhone e iPad.</p>
+            </section>
+
+            <div class="privacy-pillar">
+                <div class="pillar-card">
+                    <h3>IA 100% en el Dispositivo</h3>
+                    <p>La reconstrucción corporal 3D con 2 fotos (Apple Vision) y el escaneo LiDAR se ejecutan exclusivamente en el hardware local de su dispositivo.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>Cero Subidas a la Nube</h3>
+                    <p>Las fotos corporales, siluetas y mallas 3D de sus clientes nunca se envían a servidores de CraftApp ni a terceros.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>Sin Registro Obligatorio</h3>
+                    <p>Escanea, calcula más de 17 medidas de sastrería y exporta archivos al instante sin crear una cuenta ni iniciar sesión.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <strong>Garantía Biométrica y de Fotografías:</strong> Scan3d Tailor <strong>no</strong> realiza reconocimiento facial, identificación biométrica ni seguimiento publicitario. Las fotografías utilizadas para el escaneo 3D IA con 2 fotos se procesan únicamente en la memoria local para extraer proporciones de confección y nunca abandonan su dispositivo.
+            </div>
+
+            <h2>1. Información que Procesamos</h2>
+            <ul>
+                <li><strong>Cámara y Escaneo Corporal IA con 2 Fotos:</strong> Con su permiso, la app captura una foto frontal (A-Pose) y una de perfil de 90° procesadas localmente mediante Apple Vision para reconstruir una malla corporal 3D a escala 1:1 (<code>.USDZ</code>).</li>
+                <li><strong>Fototeca (Opcional — Fotos de Clientes Remotos):</strong> Al importar 2 fotos mediante el selector del sistema de Apple (<code>PhotosPicker</code>), la app solo accede a las imágenes que usted elige explícitamente y nunca al resto de su galería.</li>
+                <li><strong>Sensor LiDAR y Segmentación Corporal (Dispositivos Pro):</strong> En iPhone Pro e iPad Pro, los mapas de profundidad y segmentación corporal se procesan en tiempo real en RAM local para eliminar el fondo y crear la malla 3D; el vídeo en bruto nunca se graba ni se transmite.</li>
+                <li><strong>Perfiles y Modelos Locales:</strong> Todas las mallas 3D (<code>.USDZ</code>, <code>.OBJ</code>, <code>.STL</code>, <code>.PLY</code>) y medidas antropométricas se guardan únicamente en el almacenamiento seguro (Sandbox) de su dispositivo y solo salen de él cuando usted decide compartirlos o exportarlos.</li>
+            </ul>
+
+            <h2>2. Compras Dentro de la App (Apple StoreKit 2)</h2>
+            <p>Las suscripciones Pro (Mensual, Anual y Vitalicia) y los pagos son gestionados directamente por Apple Inc. CraftApp nunca recopila ni tiene acceso a sus datos de tarjeta de crédito ni a su cuenta de Apple ID.</p>
+
+            <h2>3. Retención y Eliminación de Datos</h2>
+            <p>Usted mantiene control total en todo momento: puede eliminar cualquier escaneo corporal desde la app, limpiar la caché en Ajustes o borrar todos los datos desinstalando la aplicación.</p>
+
+            <h2>4. Consentimiento al Escanear a Terceros</h2>
+            <p>Si utiliza Scan3d Tailor para medir a clientes o importar fotos enviadas por clientes, usted es responsable de contar con su consentimiento informado y proteger los informes o archivos 3D exportados conforme a la normativa aplicable.</p>
+
+            <h2>5. Privacidad de Menores y Derechos (RGPD / CCPA)</h2>
+            <p>Scan3d Tailor es una herramienta profesional de sastrería que no recopila conscientemente datos de menores de 13 años. Conforme al RGPD y la CCPA, dado que no almacenamos sus datos en servidores remotos, usted puede acceder, exportar o eliminar sus datos directamente desde su dispositivo.</p>
+
+            <h2>6. Contacto</h2>
+            <p>Si tiene preguntas sobre esta Política de Privacidad, contáctenos en:</p>
+            <p>
+                <strong>Equipo CraftApp</strong><br>
+                Correo electrónico: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--accent);">smartgroup.tq.global@gmail.com</a><br>
+                Sitio web: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--accent);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
+            </p>
+
+            <footer>
+                <p>&copy; 2026 CraftApp. Todos los derechos reservados. &bull; <a href="scan3d.tailor.terms.html">Términos de Servicio</a></p>
+            </footer>
+        </div>
+
+        <!-- VIETNAMESE CONTENT -->
+        <div id="content-vi" lang="vi">
+            <header class="header">
+                <h1>Chính Sách Bảo Mật — Scan3d Tailor</h1>
+                <p class="subtitle">Ngày hiệu lực: 03 tháng 12, 2026 &bull; Cập nhật lần cuối: 03 tháng 12, 2026</p>
+            </header>
+
+            <section>
+                <p>Tại <strong>CraftApp</strong> ("chúng tôi"), chúng tôi đặt quyền riêng tư và bảo mật dữ liệu hình thể khách hàng lên hàng đầu. Chính Sách Bảo Mật này giải thích cách ứng dụng <strong>Scan3d - May Đo &amp; Lấy Số Đo 3D</strong> (<em>Scan3d Tailor</em>) xử lý camera, ảnh chụp, dữ liệu LiDAR và hồ sơ số đo trên iPhone và iPad của bạn.</p>
+            </section>
+
+            <div class="privacy-pillar">
+                <div class="pillar-card">
+                    <h3>AI 100% Trên Thiết Bị</h3>
+                    <p>Thuật toán dựng cơ thể 3D từ 2 ảnh (Apple Vision) và quét nhanh LiDAR chạy hoàn toàn cục bộ trên chip Neural Engine của máy.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>Không Tải Ảnh Lên Đám Mây</h3>
+                    <p>Ảnh cơ thể khách hàng, đường viền silhouette và mô hình 3D tuyệt đối không bao giờ được tải lên máy chủ CraftApp hay bên thứ ba.</p>
+                </div>
+                <div class="pillar-card">
+                    <h3>Không Cần Tài Khoản</h3>
+                    <p>Bạn có thể quét cơ thể, trích xuất 17+ vòng đo may mặc và xuất file ngay lập tức mà không cần đăng ký hay đăng nhập.</p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <strong>Cam Kết Bảo Mật Ảnh &amp; Sinh Trắc Học:</strong> Scan3d Tailor <strong>không</strong> thực hiện nhận diện khuôn mặt, định danh cá nhân hay theo dõi quảng cáo. Ảnh chụp hoặc ảnh chọn từ Thư viện cho tính năng Quét AI 2 Ảnh chỉ được xử lý tạm thời trong bộ nhớ máy để tách dáng may đo và không bao giờ rời khỏi thiết bị của bạn.
+            </div>
+
+            <h2>1. Dữ Liệu Ứng Dụng Truy Cập &amp; Xử Lý</h2>
+            <ul>
+                <li><strong>Camera &amp; Quét Cơ Thể AI 2 Ảnh (Mọi iPhone/iPad):</strong> Khi được bạn cấp quyền, ứng dụng dùng camera chụp 1 ảnh chính diện (A-Pose) và 1 ảnh góc nghiêng 90°. Apple Vision (<code>VNGeneratePersonSegmentationRequest</code> &amp; <code>VNDetectHumanBodyPoseRequest</code>) chạy hoàn toàn trên máy để tách dáng, định vị khớp và dựng mô hình 3D chuẩn 1:1 (<code>.USDZ</code>).</li>
+                <li><strong>Thư Viện Ảnh (Tùy chọn — Đo Khách Từ Xa):</strong> Khi bạn chọn 2 ảnh khách gửi từ Thư viện Ảnh qua bộ chọn bảo mật của hệ thống Apple (<code>PhotosPicker</code>), ứng dụng chỉ đọc đúng 2 ảnh bạn chọn và hoàn toàn không thể truy cập các ảnh còn lại trong máy.</li>
+                <li><strong>Cảm Biến LiDAR &amp; Tách Người Thời Gian Thực (iPhone/iPad Pro):</strong> Tính năng Quét Nhanh LiDAR Body (5–10s) và Quét 360° xử lý độ sâu LiDAR ngay trên RAM nội bộ để lọc bỏ phông nền và dựng lưới 3D; luồng video gốc không bao giờ được ghi lại hay gửi ra ngoài.</li>
+                <li><strong>Lưu Trữ Cục Bộ (Sandbox):</strong> Toàn bộ mô hình 3D (<code>.USDZ</code>, <code>.OBJ</code>, <code>.STL</code>, <code>.PLY</code>) và bảng số đo may mặc được lưu riêng trong vùng nhớ bảo mật của ứng dụng trên máy bạn và chỉ chia sẻ ra ngoài khi chính bạn bấm xuất file.</li>
+            </ul>
+
+            <h2>2. Thanh Toán In-App Purchase (Apple StoreKit 2)</h2>
+            <ul>
+                <li><strong>Apple StoreKit 2:</strong> Toàn bộ giao dịch nâng cấp gói Pro (Tháng, Năm, Trọn Đời) được xử lý trực tiếp bởi Apple Inc. Chúng tôi không thu thập hay lưu trữ thông tin thẻ thanh toán hay Apple ID của bạn.</li>
+                <li><strong>Báo Cáo Lỗi Ẩn Danh (Tùy Chọn):</strong> Nếu bạn bật chia sẻ chẩn đoán với nhà phát triển trong Cài đặt iOS, Apple có thể gửi báo cáo lỗi sập app ẩn danh (hoàn toàn không chứa ảnh hay số đo cơ thể).</li>
+            </ul>
+
+            <h2>3. Lưu Trữ, Xóa Dữ Liệu &amp; Trách Nhiệm Đồng Thuận</h2>
+            <p>Bạn nắm toàn quyền kiểm soát dữ liệu trên máy: có thể xóa từng hồ sơ quét ngay trong ứng dụng, xóa bộ nhớ đệm trong Cài đặt hoặc xóa toàn bộ dữ liệu bằng cách gỡ cài đặt ứng dụng. Khi sử dụng Scan3d Tailor để đo khách hàng hoặc nhập ảnh do khách hàng gửi, bạn có trách nhiệm đảm bảo có sự đồng thuận rõ ràng của khách hàng.</p>
+
+            <h2>4. Quyền Riêng Tư Trẻ Em &amp; Quyền Người Dùng (GDPR / CCPA)</h2>
+            <p>Scan3d Tailor là công cụ hỗ trợ may đo thời trang chuyên nghiệp, không chủ định thu thập dữ liệu của trẻ em dưới 13 tuổi. Do dữ liệu không truyền về máy chủ từ xa, bạn luôn toàn quyền truy cập, xuất và xóa dữ liệu trực tiếp trên thiết bị của mình.</p>
+
+            <h2>5. Thông Tin Liên Hệ</h2>
+            <p>Nếu bạn có câu hỏi nào về Chính Sách Bảo Mật của Scan3d Tailor, vui lòng liên hệ:</p>
+            <p>
+                <strong>Đội ngũ CraftApp</strong><br>
+                Email: <a href="mailto:smartgroup.tq.global@gmail.com" style="color: var(--accent);">smartgroup.tq.global@gmail.com</a><br>
+                Website: <a href="https://iphone.smartgroupapps.io.vn/smartgroup-index.html" style="color: var(--accent);">https://iphone.smartgroupapps.io.vn/smartgroup-index.html</a>
+            </p>
+
+            <footer>
+                <p>&copy; 2026 CraftApp. Đã đăng ký bản quyền. &bull; <a href="scan3d.tailor.terms.html">Điều Khoản Dịch Vụ</a></p>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        function setLanguage(lang) {
+            const isVi = lang === 'vi';
+            const isEs = lang === 'es';
+            const isEn = lang === 'en';
+
+            document.getElementById('content-en').style.display = isEn ? 'block' : 'none';
+            document.getElementById('content-es').style.display = isEs ? 'block' : 'none';
+            document.getElementById('content-vi').style.display = isVi ? 'block' : 'none';
+
+            document.getElementById('btn-en').classList.toggle('active', isEn);
+            document.getElementById('btn-es').classList.toggle('active', isEs);
+            document.getElementById('btn-vi').classList.toggle('active', isVi);
+
+            if (isEs) {
+                document.getElementById('privacy-badge').innerText = 'Privacidad Primero';
+                document.title = 'Política de Privacidad - Scan3d Tailor';
+            } else if (isVi) {
+                document.getElementById('privacy-badge').innerText = 'Ưu tiên bảo mật';
+                document.title = 'Chính Sách Bảo Mật - Scan3d Tailor';
+            } else {
+                document.getElementById('privacy-badge').innerText = 'Privacy First';
+                document.title = 'Privacy Policy - Scan3d Tailor';
+            }
+
+            localStorage.setItem('scan3d_tailor_lang', lang);
+        }
+
+        (function() {
+            const saved = localStorage.getItem('scan3d_tailor_lang') || localStorage.getItem('scan3d_lang');
+            if (saved) {
+                setLanguage(saved);
+            } else {
+                const userLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+                if (userLang.startsWith('vi')) {
+                    setLanguage('vi');
+                } else if (userLang.startsWith('es')) {
+                    setLanguage('es');
+                } else {
+                    setLanguage('en');
+                }
+            }
+        })();
+    </script>
+</body>
+</html>
